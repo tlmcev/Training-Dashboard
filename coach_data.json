@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27 19:43:02",
+  "updated_at": "2026-11-28 18:34:04",
   "current_week": 18,
   "phase": "training",
   "days_to_plan_start": 0,
@@ -2439,51 +2439,43 @@
   ],
   "weather": [
     {
-      "date": "2026-11-27",
-      "high": 57,
-      "low": 40,
-      "precip": 0.04,
-      "windspeed": 17,
-      "code": 55
-    },
-    {
       "date": "2026-11-28",
-      "high": 46,
-      "low": 40,
+      "high": 50,
+      "low": 41,
       "precip": 0.0,
-      "windspeed": 15,
+      "windspeed": 17,
       "code": 3
     },
     {
       "date": "2026-11-29",
-      "high": 54,
+      "high": 51,
       "low": 38,
       "precip": 0.0,
-      "windspeed": 13,
+      "windspeed": 10,
       "code": 3
     },
     {
       "date": "2026-11-30",
-      "high": 58,
+      "high": 59,
       "low": 42,
-      "precip": 0.36,
-      "windspeed": 24,
-      "code": 63
+      "precip": 1.2,
+      "windspeed": 22,
+      "code": 65
     },
     {
       "date": "2026-12-01",
       "high": 47,
       "low": 39,
       "precip": 0.0,
-      "windspeed": 14,
+      "windspeed": 15,
       "code": 3
     },
     {
       "date": "2026-12-02",
       "high": 49,
-      "low": 41,
+      "low": 42,
       "precip": 0.0,
-      "windspeed": 9,
+      "windspeed": 8,
       "code": 3
     },
     {
@@ -2491,7 +2483,15 @@
       "high": 54,
       "low": 44,
       "precip": 0.0,
-      "windspeed": 10,
+      "windspeed": 9,
+      "code": 3
+    },
+    {
+      "date": "2026-12-04",
+      "high": 54,
+      "low": 48,
+      "precip": 0.0,
+      "windspeed": 8,
       "code": 3
     }
   ],
@@ -2542,5 +2542,5 @@
     "Z5": 0
   },
   "max_hr": 190,
-  "advice": "Alright Tom, great job making it through the NYC Marathon! Today is Friday, November 27, 2026, which means the marathon was 27 days ago. The training plan you provided was for the week *leading up to* the marathon, so we're well into your post-marathon recovery phase now.\n\n### Fitness Assessment\nBased on your pre-marathon data (up to October 30th), you demonstrated excellent aerobic development, with your heart rate trending down 10bpm over your last 6 runs, indicating improved efficiency. Your Z2 runs consistently maintained a healthy 142-147bpm range at paces around 9:00-10:00/mi, with solid power output (230-265W), all pointing to a well-built aerobic base going into the race.\n\n### This Week's Focus\nThe provided plan was for your marathon week (Oct 26 - Nov 1). As the NYC Marathon was 27 days ago, your current focus should be on continued, gentle recovery and re-establishing a light routine. For this week (Nov 23-29), I recommend prioritizing active recovery like walking, light cross-training, or very short, easy runs (1-2 miles) purely by feel, if your body is ready.\n\n### Key Priorities\n*   **Listen to your body:** Any activity should feel effortless and pain-free. If you run, keep your heart rate strictly in Z2 (below 154bpm) at a conversational pace, similar to your 10:14/mi shakeout pace.\n*   **Refuel and Rehydrate:** Continue to prioritize nutrient-dense foods and adequate hydration to support muscle repair and overall recovery from the marathon effort.\n*   **Reflect and Recharge:** Take this time to process your marathon experience, celebrate your achievement, and consider what your next running goals might be without any pressure.\n\n### Watch Out For\nYour final week of taper saw a very low 3.6 miles of running, significantly less than the plan's 7 miles, which could indicate pre-marathon fatigue or an overly conservative approach. Now, be vigilant against the common post-marathon trap of returning to intensity too quickly; prioritize gentle movement and rest to prevent injury or burnout.\n\n### Upcoming Milestones\nThe next significant milestone is a full, healthy return to consistent, easy running. We can look forward to gradually building back your base mileage over the next few weeks, potentially targeting a fun 5K or 10K race in early 2027 as a re-entry point to structured training."
+  "advice": "Alright Tom, let's get you squared away. First things first, a huge congratulations on tackling the NYC Marathon on November 1st! That's a massive accomplishment, and you put in some serious work to get there.\n\nNow, let's address the plan. The Hal Higdon Novice 2 plan you've referenced is for the *week of* the marathon. Since today is Saturday, November 28, 2026, the NYC Marathon was actually 28 days ago. We're well into your post-marathon recovery phase, which is just as crucial as the training itself.\n\nHere's your updated coaching brief:\n\n**Fitness Assessment**\nYou demonstrated excellent aerobic development leading into the NYC Marathon, with 74% of your recent runs consistently in Zone 2 and a notable 10bpm decrease in average HR over your last 6 runs, indicating strong aerobic adaptation. Your long runs, like 16.51 miles at 9:47/mi (avg HR 152 bpm, Z2) and 13.57 miles at 9:39/mi (avg HR 151 bpm, Z2), show solid endurance at your predicted marathon pace of 9:28/mi. Your consistent power output (e.g., 261-265W for 3-7 mile runs) further confirms a robust fitness base.\n\n**This Week's Focus**\nWhile the provided plan outlines a taper week, the NYC Marathon was actually 28 days ago. Therefore, this week, Saturday, November 28, 2026, should be dedicated to continued active recovery and gentle re-introduction to movement. If you feel completely recovered, very light, optional activities such as a 2-3 mile easy run (similar to the distances in the provided plan) or gentle cross-training are appropriate. These activities should be purely for enjoyment and blood flow, not for hitting specific paces or building fitness.\n\n**Key Priorities**\n*   Prioritize complete physical and mental recovery from the NYC Marathon, ensuring no lingering fatigue or soreness.\n*   Any chosen activity, including short runs, must remain strictly in Zone 2 (below 154 bpm) at a conversational effort, focusing on gentle movement.\n*   Continue to listen intently to your body, prioritizing rest and recovery over pushing any mileage or pace.\n\n**Watch Out For**\nA significant red flag would be the temptation to abruptly increase mileage or intensity, especially since your recent run data only extends to pre-marathon shakeouts (e.g., 1.77mi on Oct 30). Pushing too hard too soon in this post-marathon phase could lead to renewed fatigue or injury.\n\n**Upcoming Milestones**\nLook forward to setting new, enjoyable running goals for 2027, such as planning a fun, shorter race in the new year or gradually building a fresh base for a spring training cycle. This marks a transition from recovery to a thoughtful re-engagement with your running journey."
 }

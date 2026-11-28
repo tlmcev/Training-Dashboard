@@ -16,12 +16,12 @@
 
 ## AI Coach Snapshot
 
-Alright Tom, great job making it through the NYC Marathon! Today is Friday, November 27, 2026, which means the marathon was 27 days ago. The training plan you provided was for the week *leading up to* the marathon, so we're well into your post-marathon recovery phase now.
+Alright Tom, let's get you squared away. First things first, a huge congratulations on tackling the NYC Marathon on November 1st! That's a massive accomplishment, and you put in some serious work to get there.
 
-### Fitness Assessment
-Based on your pre-marathon data (up to October 30th), you demonstrated excellent aerobic development, with your heart rate trending down 10bpm over your last 6 runs, indicating improved efficiency. Your Z2 runs consistently maintained a healthy 142-147bpm range at paces around 9:00-10:00/mi, with solid power output (230-265W), all pointing to a well-built aerobic base going into the race.
+Now, let's address the plan. The Hal Higdon Novice 2 plan you've referenced is for the *week of* the marathon. Since today is Saturday, November 28, 2026, the NYC Marathon was actually 28 days ago. We're well into your post-marathon recovery phase, which is just as crucial as the training itself.
 
-### This Week's Focus
+Here's your updated coaching brief:
+
 
 *[Read full coaching advice →](./latest_advice.txt)*
 
@@ -51,4 +51,4 @@ Based on your pre-marathon data (up to October 30th), you demonstrated excellent
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-11-27 19:43:02 UTC | Run ID: 46058624093*
+*Last updated: 2026-11-28 18:34:04 UTC | Run ID: 46176548641*
