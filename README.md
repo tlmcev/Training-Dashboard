@@ -16,12 +16,12 @@
 
 ## AI Coach Snapshot
 
-Alright Tom, fantastic work wrapping up your NYC Marathon journey! Let's get you a brief looking back at your incredible build-up and forward into a well-deserved recovery.
+Alright Tom, let's get you recovered and ready for your next chapter after conquering New York!
 
 **Fitness Assessment**
-Your training shows excellent aerobic development, with your HR trending down by 10bpm over the last six runs, indicating strong adaptation. You consistently maintained Z2 during long runs like your 16.51mi at 9:47/mi (avg HR 152bpm) and 13.57mi at 9:39/mi (avg HR 151bpm), demonstrating controlled effort and efficiency. Consistent power output around 250-260W on these longer efforts, combined with 74% of your recent runs in Z2, confirms you built a robust base, perfectly preparing you for the marathon.
+Tom, your pre-marathon training showcased excellent aerobic development, with your HR trending down 10bpm over the last six runs, indicating great efficiency. You consistently held an average pace in the 9:00-9:30/mi range with average HRs in the 140s bpm (solid Z2) and power output around 250-270W. This demonstrated a strong endurance base and readiness for the marathon.
 
-**This Week's Focus (Nov 29 - Dec 5)**
+**This Week's Focus**
 
 *[Read full coaching advice →](./latest_advice.txt)*
 
@@ -51,4 +51,4 @@ Your training shows excellent aerobic development, with your HR trending down by
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-11-29 18:56:09 UTC | Run ID: 46298000853*
+*Last updated: 2026-11-30 23:47:31 UTC | Run ID: 46539692477*
