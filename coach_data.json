@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 23:47:31",
+  "updated_at": "2026-12-02 08:19:45",
   "current_week": 18,
   "phase": "training",
   "days_to_plan_start": 0,
@@ -2439,24 +2439,8 @@
   ],
   "weather": [
     {
-      "date": "2026-11-30",
-      "high": 58,
-      "low": 38,
-      "precip": 0.46,
-      "windspeed": 19,
-      "code": 63
-    },
-    {
-      "date": "2026-12-01",
-      "high": 45,
-      "low": 34,
-      "precip": 0.0,
-      "windspeed": 9,
-      "code": 3
-    },
-    {
       "date": "2026-12-02",
-      "high": 50,
+      "high": 48,
       "low": 32,
       "precip": 0.0,
       "windspeed": 6,
@@ -2464,35 +2448,51 @@
     },
     {
       "date": "2026-12-03",
-      "high": 54,
-      "low": 44,
+      "high": 52,
+      "low": 35,
       "precip": 0.0,
       "windspeed": 10,
       "code": 3
     },
     {
       "date": "2026-12-04",
-      "high": 54,
-      "low": 49,
+      "high": 56,
+      "low": 48,
       "precip": 0.0,
-      "windspeed": 9,
-      "code": 51
+      "windspeed": 8,
+      "code": 3
     },
     {
       "date": "2026-12-05",
-      "high": 56,
-      "low": 49,
-      "precip": 0.61,
-      "windspeed": 13,
-      "code": 63
+      "high": 59,
+      "low": 53,
+      "precip": 0.17,
+      "windspeed": 11,
+      "code": 61
     },
     {
       "date": "2026-12-06",
-      "high": 53,
-      "low": 49,
-      "precip": 0.04,
-      "windspeed": 14,
+      "high": 55,
+      "low": 50,
+      "precip": 0.02,
+      "windspeed": 12,
       "code": 51
+    },
+    {
+      "date": "2026-12-07",
+      "high": 57,
+      "low": 40,
+      "precip": 1.38,
+      "windspeed": 21,
+      "code": 63
+    },
+    {
+      "date": "2026-12-08",
+      "high": 44,
+      "low": 38,
+      "precip": 0.0,
+      "windspeed": 18,
+      "code": 0
     }
   ],
   "avg_pace_sec": 568.9,
@@ -2542,5 +2542,5 @@
     "Z5": 0
   },
   "max_hr": 190,
-  "advice": "Alright Tom, let's get you recovered and ready for your next chapter after conquering New York!\n\n**Fitness Assessment**\nTom, your pre-marathon training showcased excellent aerobic development, with your HR trending down 10bpm over the last six runs, indicating great efficiency. You consistently held an average pace in the 9:00-9:30/mi range with average HRs in the 140s bpm (solid Z2) and power output around 250-270W. This demonstrated a strong endurance base and readiness for the marathon.\n\n**This Week's Focus**\nThe NYC Marathon concluded on November 1st, meaning this week (November 30th - December 6th) is a crucial post-marathon recovery period, not a pre-race taper. While the Hal Higdon plan lists runs of 3m, 2m, and 2m, these should be adapted into *optional* very light walks or extremely slow, short jogs to aid circulation, completely disregarding the \"Sun: Marathon\" entry. Focus solely on active recovery and listening to your body, keeping any movement in Z1 or very low Z2.\n\n**Key Priorities**\n*   **Holistic Recovery:** Prioritize rest, nutritious food, hydration, and gentle movement like stretching or walking to aid muscle repair and energy restoration.\n*   **Body Scan:** Pay close attention to any lingering aches, pains, or unusual fatigue from the marathon, ensuring full resolution before considering any serious running.\n*   **Mental Recharge:** Allow yourself a mental break from structured training, enjoying movement without performance pressure.\n\n**Watch Out For**\nAvoid pushing through any residual soreness or fatigue from the marathon; forcing runs too soon can prolong recovery or lead to compensatory injuries.\n\n**Upcoming Milestones**\nA healthy and energized return to consistent, enjoyable running, laying the groundwork for future fitness goals in the coming weeks."
+  "advice": "**Fitness Assessment**  \nTom, your aerobic base is looking remarkably solid, highlighted by a strong taper block culminating in your October 24 run at a 9:23/mi pace with 261W. Across your recent miles, your heart rate has trended down by 10 bpm, locking comfortably into Z2 (averaging 142\u2013152 bpm against your 190 max) while maintaining a steady cadence and efficient output. Your Riegel-predicted marathon finish time sits right at 4:18:57 based on a solid 9:28/mi average pace.\n\n**This Week's Focus**  \nThe plan calls for easy, short mileage this week with a 3-mile run on Tuesday, a 2-mile run today, and another 2-mile run on Saturday. Keep all these efforts strictly conversational, targeting your Z2 range below 154 bpm at an easy, comfortable pace around 9:30\u201311:00/mi. \n\n**Key Priorities**  \n\u2022 Keep all Z2 runs strictly below 154 bpm to ensure proper recovery and aerobic maintenance.  \n\u2022 Monitor your power output around 230-260W to keep your effort level relaxed and controlled.  \n\n**Watch Out For**  \nWatch out for creeping post-race fatigue or trying to jump back into high-intensity speedwork too quickly now that race day has passed.\n\n**Upcoming Milestones**  \nLook forward to enjoying a well-earned off-season recharge before picking up a new training block in the new year."
 }

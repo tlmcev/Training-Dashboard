@@ -16,12 +16,12 @@
 
 ## AI Coach Snapshot
 
-Alright Tom, let's get you recovered and ready for your next chapter after conquering New York!
+**Fitness Assessment**  
+Tom, your aerobic base is looking remarkably solid, highlighted by a strong taper block culminating in your October 24 run at a 9:23/mi pace with 261W. Across your recent miles, your heart rate has trended down by 10 bpm, locking comfortably into Z2 (averaging 142–152 bpm against your 190 max) while maintaining a steady cadence and efficient output. Your Riegel-predicted marathon finish time sits right at 4:18:57 based on a solid 9:28/mi average pace.
 
-**Fitness Assessment**
-Tom, your pre-marathon training showcased excellent aerobic development, with your HR trending down 10bpm over the last six runs, indicating great efficiency. You consistently held an average pace in the 9:00-9:30/mi range with average HRs in the 140s bpm (solid Z2) and power output around 250-270W. This demonstrated a strong endurance base and readiness for the marathon.
+**This Week's Focus**  
+The plan calls for easy, short mileage this week with a 3-mile run on Tuesday, a 2-mile run today, and another 2-mile run on Saturday. Keep all these efforts strictly conversational, targeting your Z2 range below 154 bpm at an easy, comfortable pace around 9:30–11:00/mi. 
 
-**This Week's Focus**
 
 *[Read full coaching advice →](./latest_advice.txt)*
 
@@ -51,4 +51,4 @@ Tom, your pre-marathon training showcased excellent aerobic development, with yo
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-11-30 23:47:31 UTC | Run ID: 46539692477*
+*Last updated: 2026-12-02 08:19:45 UTC | Run ID: 46840250016*
