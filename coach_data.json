@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 08:19:45",
+  "updated_at": "2026-12-03 12:58:37",
   "current_week": 18,
   "phase": "training",
   "days_to_plan_start": 0,
@@ -2439,60 +2439,60 @@
   ],
   "weather": [
     {
-      "date": "2026-12-02",
-      "high": 48,
-      "low": 32,
-      "precip": 0.0,
-      "windspeed": 6,
-      "code": 3
-    },
-    {
       "date": "2026-12-03",
-      "high": 52,
-      "low": 35,
+      "high": 53,
+      "low": 37,
       "precip": 0.0,
-      "windspeed": 10,
+      "windspeed": 9,
       "code": 3
     },
     {
       "date": "2026-12-04",
-      "high": 56,
-      "low": 48,
-      "precip": 0.0,
-      "windspeed": 8,
+      "high": 57,
+      "low": 43,
+      "precip": 0.01,
+      "windspeed": 9,
       "code": 3
     },
     {
       "date": "2026-12-05",
-      "high": 59,
-      "low": 53,
-      "precip": 0.17,
-      "windspeed": 11,
-      "code": 61
-    },
-    {
-      "date": "2026-12-06",
-      "high": 55,
-      "low": 50,
-      "precip": 0.02,
-      "windspeed": 12,
-      "code": 51
-    },
-    {
-      "date": "2026-12-07",
-      "high": 57,
-      "low": 40,
-      "precip": 1.38,
-      "windspeed": 21,
+      "high": 60,
+      "low": 51,
+      "precip": 0.23,
+      "windspeed": 10,
       "code": 63
     },
     {
+      "date": "2026-12-06",
+      "high": 56,
+      "low": 47,
+      "precip": 0.07,
+      "windspeed": 20,
+      "code": 53
+    },
+    {
+      "date": "2026-12-07",
+      "high": 65,
+      "low": 44,
+      "precip": 1.08,
+      "windspeed": 25,
+      "code": 82
+    },
+    {
       "date": "2026-12-08",
-      "high": 44,
+      "high": 46,
+      "low": 39,
+      "precip": 0.0,
+      "windspeed": 12,
+      "code": 0
+    },
+    {
+      "date": "2026-12-09",
+      "high": 46,
       "low": 38,
       "precip": 0.0,
-      "windspeed": 18,
-      "code": 0
+      "windspeed": 8,
+      "code": 3
     }
   ],
   "avg_pace_sec": 568.9,
@@ -2542,5 +2542,5 @@
     "Z5": 0
   },
   "max_hr": 190,
-  "advice": "**Fitness Assessment**  \nTom, your aerobic base is looking remarkably solid, highlighted by a strong taper block culminating in your October 24 run at a 9:23/mi pace with 261W. Across your recent miles, your heart rate has trended down by 10 bpm, locking comfortably into Z2 (averaging 142\u2013152 bpm against your 190 max) while maintaining a steady cadence and efficient output. Your Riegel-predicted marathon finish time sits right at 4:18:57 based on a solid 9:28/mi average pace.\n\n**This Week's Focus**  \nThe plan calls for easy, short mileage this week with a 3-mile run on Tuesday, a 2-mile run today, and another 2-mile run on Saturday. Keep all these efforts strictly conversational, targeting your Z2 range below 154 bpm at an easy, comfortable pace around 9:30\u201311:00/mi. \n\n**Key Priorities**  \n\u2022 Keep all Z2 runs strictly below 154 bpm to ensure proper recovery and aerobic maintenance.  \n\u2022 Monitor your power output around 230-260W to keep your effort level relaxed and controlled.  \n\n**Watch Out For**  \nWatch out for creeping post-race fatigue or trying to jump back into high-intensity speedwork too quickly now that race day has passed.\n\n**Upcoming Milestones**  \nLook forward to enjoying a well-earned off-season recharge before picking up a new training block in the new year."
+  "advice": "**Fitness Assessment**\nTom, your recent aerobic base looks exceptionally solid, highlighted by a strong 16.51-mile effort on October 3 at a 9:47/mi pace while keeping your average heart rate at 152 bpm in Z2. Your heart rate has trended down by 10 bpm over your last six runs, proving fantastic aerobic adaptation as you wrapped up your training block. Furthermore, your Riegel prediction pins your marathon potential right around a 4:18:57 finish (averaging a 9:28/mi pace), which aligns neatly with your consistent Z2 power output averaging around 250\u2013265W.\n\n**This Week's Focus**\nSince the NYC Marathon took place on November 1 and you are currently in early December recovery mode, your \"plan\" this week is all about gentle movement to heal rather than peak training. Keep your Tuesday (3 mi), Wednesday (2 mi), and Saturday (2 mi) shakeout runs strictly conversational and easy, aiming to keep your heart rate comfortably below your 154 bpm Z2 ceiling. Enjoy the low-pressure miles with no pace or power expectations as your body continues its post-marathon recovery.\n\n**Key Priorities**\n* Keep your heart rate strictly below 154 bpm on all short runs this week to protect your recovering aerobic system.\n* Listen to your legs; if any residual post-marathon soreness flares up, swap a running day for a rest day without hesitation.\n* Prioritize sleep and hydration as New York transitions into chilly, damp December weather.\n\n**Watch Out For**\nWatch out for the damp and breezy weather coming this weekend\u2014with rain on Saturday (60\u00b0F, 10mph winds) and drizzle on Sunday\u2014which can chill your muscles quickly during slower, post-recovery miles.\n\n**Upcoming Milestones**\nLook forward to fully wrapping up your mandatory post-marathon recovery block later this month so you can officially start mapping out your fun winter base-building phase and next racing goals."
 }

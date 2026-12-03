@@ -16,11 +16,11 @@
 
 ## AI Coach Snapshot
 
-**Fitness Assessment**  
-Tom, your aerobic base is looking remarkably solid, highlighted by a strong taper block culminating in your October 24 run at a 9:23/mi pace with 261W. Across your recent miles, your heart rate has trended down by 10 bpm, locking comfortably into Z2 (averaging 142–152 bpm against your 190 max) while maintaining a steady cadence and efficient output. Your Riegel-predicted marathon finish time sits right at 4:18:57 based on a solid 9:28/mi average pace.
+**Fitness Assessment**
+Tom, your recent aerobic base looks exceptionally solid, highlighted by a strong 16.51-mile effort on October 3 at a 9:47/mi pace while keeping your average heart rate at 152 bpm in Z2. Your heart rate has trended down by 10 bpm over your last six runs, proving fantastic aerobic adaptation as you wrapped up your training block. Furthermore, your Riegel prediction pins your marathon potential right around a 4:18:57 finish (averaging a 9:28/mi pace), which aligns neatly with your consistent Z2 power output averaging around 250–265W.
 
-**This Week's Focus**  
-The plan calls for easy, short mileage this week with a 3-mile run on Tuesday, a 2-mile run today, and another 2-mile run on Saturday. Keep all these efforts strictly conversational, targeting your Z2 range below 154 bpm at an easy, comfortable pace around 9:30–11:00/mi. 
+**This Week's Focus**
+Since the NYC Marathon took place on November 1 and you are currently in early December recovery mode, your "plan" this week is all about gentle movement to heal rather than peak training. Keep your Tuesday (3 mi), Wednesday (2 mi), and Saturday (2 mi) shakeout runs strictly conversational and easy, aiming to keep your heart rate comfortably below your 154 bpm Z2 ceiling. Enjoy the low-pressure miles with no pace or power expectations as your body continues its post-marathon recovery.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ The plan calls for easy, short mileage this week with a 3-mile run on Tuesday, a
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-02 08:19:45 UTC | Run ID: 46840250016*
+*Last updated: 2026-12-03 12:58:37 UTC | Run ID: 47110902654*
