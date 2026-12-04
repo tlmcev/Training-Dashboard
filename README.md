@@ -17,10 +17,10 @@
 ## AI Coach Snapshot
 
 **Fitness Assessment**
-Tom, your recent aerobic base looks exceptionally solid, highlighted by a strong 16.51-mile effort on October 3 at a 9:47/mi pace while keeping your average heart rate at 152 bpm in Z2. Your heart rate has trended down by 10 bpm over your last six runs, proving fantastic aerobic adaptation as you wrapped up your training block. Furthermore, your Riegel prediction pins your marathon potential right around a 4:18:57 finish (averaging a 9:28/mi pace), which aligns neatly with your consistent Z2 power output averaging around 250–265W.
+Tom, your aerobic base is looking exceptionally solid, anchored by a recent marathon finish averaging a steady 9:28/mi overall pace. Your heart rate data confirms fantastic efficiency: 74% of your recent running is locked into Zone 2, and your HR has trended down by 10 bpm over your last six runs. You're generating reliable power output—averaging around 250–265W on your short-to-medium efforts—proving your body knows how to process oxygen and maintain form under load.
 
 **This Week's Focus**
-Since the NYC Marathon took place on November 1 and you are currently in early December recovery mode, your "plan" this week is all about gentle movement to heal rather than peak training. Keep your Tuesday (3 mi), Wednesday (2 mi), and Saturday (2 mi) shakeout runs strictly conversational and easy, aiming to keep your heart rate comfortably below your 154 bpm Z2 ceiling. Enjoy the low-pressure miles with no pace or power expectations as your body continues its post-marathon recovery.
+Since the NYC Marathon was back on November 1, we are currently in an off-season recovery and reverse-taper window. Per your Hal Higdon-inspired placeholder schedule, keep your Tuesday (3m) and Wednesday (2m) runs strictly conversational in Zone 2, staying well below your 154 bpm ceiling. Your Saturday 2m jog should act as a light, flush-out effort before you return to a structured base-building phase next week.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Since the NYC Marathon took place on November 1 and you are currently in early D
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-03 12:58:37 UTC | Run ID: 47110902654*
+*Last updated: 2026-12-04 19:29:42 UTC | Run ID: 47408848403*

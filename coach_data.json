@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 12:58:37",
+  "updated_at": "2026-12-04 19:29:42",
   "current_week": 18,
   "phase": "training",
   "days_to_plan_start": 0,
@@ -2439,60 +2439,60 @@
   ],
   "weather": [
     {
-      "date": "2026-12-03",
-      "high": 53,
-      "low": 37,
-      "precip": 0.0,
-      "windspeed": 9,
-      "code": 3
-    },
-    {
       "date": "2026-12-04",
-      "high": 57,
-      "low": 43,
-      "precip": 0.01,
+      "high": 60,
+      "low": 44,
+      "precip": 0.02,
       "windspeed": 9,
-      "code": 3
+      "code": 51
     },
     {
       "date": "2026-12-05",
-      "high": 60,
-      "low": 51,
-      "precip": 0.23,
-      "windspeed": 10,
-      "code": 63
+      "high": 63,
+      "low": 44,
+      "precip": 0.75,
+      "windspeed": 12,
+      "code": 65
     },
     {
       "date": "2026-12-06",
-      "high": 56,
-      "low": 47,
+      "high": 54,
+      "low": 38,
       "precip": 0.07,
       "windspeed": 20,
-      "code": 53
+      "code": 61
     },
     {
       "date": "2026-12-07",
-      "high": 65,
-      "low": 44,
-      "precip": 1.08,
-      "windspeed": 25,
-      "code": 82
+      "high": 62,
+      "low": 45,
+      "precip": 0.88,
+      "windspeed": 30,
+      "code": 65
     },
     {
       "date": "2026-12-08",
-      "high": 46,
-      "low": 39,
+      "high": 51,
+      "low": 41,
       "precip": 0.0,
-      "windspeed": 12,
+      "windspeed": 9,
       "code": 0
     },
     {
       "date": "2026-12-09",
-      "high": 46,
-      "low": 38,
+      "high": 51,
+      "low": 43,
       "precip": 0.0,
-      "windspeed": 8,
-      "code": 3
+      "windspeed": 9,
+      "code": 1
+    },
+    {
+      "date": "2026-12-10",
+      "high": 46,
+      "low": 42,
+      "precip": 0.09,
+      "windspeed": 5,
+      "code": 55
     }
   ],
   "avg_pace_sec": 568.9,
@@ -2542,5 +2542,5 @@
     "Z5": 0
   },
   "max_hr": 190,
-  "advice": "**Fitness Assessment**\nTom, your recent aerobic base looks exceptionally solid, highlighted by a strong 16.51-mile effort on October 3 at a 9:47/mi pace while keeping your average heart rate at 152 bpm in Z2. Your heart rate has trended down by 10 bpm over your last six runs, proving fantastic aerobic adaptation as you wrapped up your training block. Furthermore, your Riegel prediction pins your marathon potential right around a 4:18:57 finish (averaging a 9:28/mi pace), which aligns neatly with your consistent Z2 power output averaging around 250\u2013265W.\n\n**This Week's Focus**\nSince the NYC Marathon took place on November 1 and you are currently in early December recovery mode, your \"plan\" this week is all about gentle movement to heal rather than peak training. Keep your Tuesday (3 mi), Wednesday (2 mi), and Saturday (2 mi) shakeout runs strictly conversational and easy, aiming to keep your heart rate comfortably below your 154 bpm Z2 ceiling. Enjoy the low-pressure miles with no pace or power expectations as your body continues its post-marathon recovery.\n\n**Key Priorities**\n* Keep your heart rate strictly below 154 bpm on all short runs this week to protect your recovering aerobic system.\n* Listen to your legs; if any residual post-marathon soreness flares up, swap a running day for a rest day without hesitation.\n* Prioritize sleep and hydration as New York transitions into chilly, damp December weather.\n\n**Watch Out For**\nWatch out for the damp and breezy weather coming this weekend\u2014with rain on Saturday (60\u00b0F, 10mph winds) and drizzle on Sunday\u2014which can chill your muscles quickly during slower, post-recovery miles.\n\n**Upcoming Milestones**\nLook forward to fully wrapping up your mandatory post-marathon recovery block later this month so you can officially start mapping out your fun winter base-building phase and next racing goals."
+  "advice": "**Fitness Assessment**\nTom, your aerobic base is looking exceptionally solid, anchored by a recent marathon finish averaging a steady 9:28/mi overall pace. Your heart rate data confirms fantastic efficiency: 74% of your recent running is locked into Zone 2, and your HR has trended down by 10 bpm over your last six runs. You're generating reliable power output\u2014averaging around 250\u2013265W on your short-to-medium efforts\u2014proving your body knows how to process oxygen and maintain form under load.\n\n**This Week's Focus**\nSince the NYC Marathon was back on November 1, we are currently in an off-season recovery and reverse-taper window. Per your Hal Higdon-inspired placeholder schedule, keep your Tuesday (3m) and Wednesday (2m) runs strictly conversational in Zone 2, staying well below your 154 bpm ceiling. Your Saturday 2m jog should act as a light, flush-out effort before you return to a structured base-building phase next week.\n\n**Key Priorities**\n* Keep all short runs firmly in Zone 2, ensuring your heart rate stays under 145\u2013154 bpm while you ease back into routine.\n* Respect the weather\u2014with heavy rain and winds up to 30mph expected through the weekend, prioritize safety and indoor treadmills if necessary.\n* Focus purely on mechanical recovery and enjoying low-stakes miles with zero pressure on your 9:23/mi to 9:47/mi long-run paces from October.\n\n**Watch Out For**\nThe incoming weekend weather is messy, featuring rain and high winds up to 30 mph on Sunday (December 7th), so do not force outdoor mileage if the conditions compromise your footing or recovery. \n\n**Upcoming Milestones**\nLook forward to completely clearing this unstructured recovery week and officially locking in your new, customized winter base-building block starting next week."
 }
