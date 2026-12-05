@@ -16,12 +16,12 @@
 
 ## AI Coach Snapshot
 
-**Fitness Assessment**
-Tom, your aerobic base is looking exceptionally solid, anchored by a recent marathon finish averaging a steady 9:28/mi overall pace. Your heart rate data confirms fantastic efficiency: 74% of your recent running is locked into Zone 2, and your HR has trended down by 10 bpm over your last six runs. You're generating reliable power output—averaging around 250–265W on your short-to-medium efforts—proving your body knows how to process oxygen and maintain form under load.
+**Fitness Assessment** — Tom, your aerobic base is looking remarkably solid, highlighted by your HR trending down by 10 bpm over your last 6 runs while holding a comfortable 9:00–9:30/mi pace. Your 16.51-mile run on Oct 3rd (“Rich Girl”) at a 9:47/mi pace with an average HR of 152 bpm (firmly in Z2) proves your endurance is right where it needs to be. Based on your recent data, Riegel predicts a very respectable 4:18:57 marathon finish time (averaging 9:28/mi).
 
-**This Week's Focus**
-Since the NYC Marathon was back on November 1, we are currently in an off-season recovery and reverse-taper window. Per your Hal Higdon-inspired placeholder schedule, keep your Tuesday (3m) and Wednesday (2m) runs strictly conversational in Zone 2, staying well below your 154 bpm ceiling. Your Saturday 2m jog should act as a light, flush-out effort before you return to a structured base-building phase next week.
+**This Week's Focus** — Today’s scheduled 2-mile run calls for an easy, conversational Z2 effort to shake off the rainy elements, keeping your heart rate well under your 154 bpm ceiling. Tuesday and Wednesday feature short 3-mile and 2-mile runs where you should maintain that same easy Z2 discipline (aiming for around a 9:30–10:00/mi pace, similar to your 11:36/mi shakeout or 10:14/mi taper runs). Since the NYC Marathon actually took place a month ago on November 1st, use these short maintenance miles to ease back into a normal routine without overexerting.
 
+**Key Priorities** — 
+* Keep all easy recovery miles strictly in Z2, capping your heart rate below the 154 bpm threshold.
 
 *[Read full coaching advice →](./latest_advice.txt)*
 
@@ -51,4 +51,4 @@ Since the NYC Marathon was back on November 1, we are currently in an off-season
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-04 19:29:42 UTC | Run ID: 47408848403*
+*Last updated: 2026-12-05 18:59:27 UTC | Run ID: 47556914166*
