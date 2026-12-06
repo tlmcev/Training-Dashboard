@@ -16,12 +16,12 @@
 
 ## AI Coach Snapshot
 
-**Fitness Assessment** — Tom, your aerobic base is looking remarkably solid, highlighted by your HR trending down by 10 bpm over your last 6 runs while holding a comfortable 9:00–9:30/mi pace. Your 16.51-mile run on Oct 3rd (“Rich Girl”) at a 9:47/mi pace with an average HR of 152 bpm (firmly in Z2) proves your endurance is right where it needs to be. Based on your recent data, Riegel predicts a very respectable 4:18:57 marathon finish time (averaging 9:28/mi).
+**Fitness Assessment**
+Tom, your aerobic base heading into this post-race recovery period is rock solid, anchored by a consistent Z2 heart rate averaging in the mid-140s across your 16.5-mile and 13.5-mile long runs (such as your 9:47/mi pace at 152 bpm on Oct 3). Your Riegel-predicted marathon finish time sits at 4:18:57 (9:28/mi pace), proving that your training under Hal Higdon Novice 2 successfully built your endurance. Furthermore, your HR trending down by 10 bpm over your final six pre-race runs highlights excellent physiological adaptation.
 
-**This Week's Focus** — Today’s scheduled 2-mile run calls for an easy, conversational Z2 effort to shake off the rainy elements, keeping your heart rate well under your 154 bpm ceiling. Tuesday and Wednesday feature short 3-mile and 2-mile runs where you should maintain that same easy Z2 discipline (aiming for around a 9:30–10:00/mi pace, similar to your 11:36/mi shakeout or 10:14/mi taper runs). Since the NYC Marathon actually took place a month ago on November 1st, use these short maintenance miles to ease back into a normal routine without overexerting.
+**This Week's Focus**
+Since today marks five weeks *after* the NYC Marathon (Nov 1), this week's scheduled Novice 2 taper/race-week template serves as a light post-season recovery structure: short, low-stress outings like Tuesday's 3-miler and Wednesday's 2-miler. Keep your easy efforts strictly in Z2 below 154 bpm, targeting a relaxed conversational pace around 9:30 to 11:30/mi (matching your recent 11:36/mi shakeout). Treat today's "Marathon" slot on the schedule as a complete rest day or an easy walk given the rainy 53°F weather and post-race status.
 
-**Key Priorities** — 
-* Keep all easy recovery miles strictly in Z2, capping your heart rate below the 154 bpm threshold.
 
 *[Read full coaching advice →](./latest_advice.txt)*
 
@@ -51,4 +51,4 @@
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-05 18:59:27 UTC | Run ID: 47556914166*
+*Last updated: 2026-12-06 18:57:15 UTC | Run ID: 47688367324*

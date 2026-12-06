@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 18:59:27",
+  "updated_at": "2026-12-06 18:57:15",
   "current_week": 18,
   "phase": "training",
   "days_to_plan_start": 0,
@@ -2439,60 +2439,60 @@
   ],
   "weather": [
     {
-      "date": "2026-12-05",
-      "high": 64,
-      "low": 45,
-      "precip": 0.3,
-      "windspeed": 9,
-      "code": 63
-    },
-    {
       "date": "2026-12-06",
-      "high": 52,
-      "low": 39,
-      "precip": 0.1,
-      "windspeed": 10,
+      "high": 53,
+      "low": 41,
+      "precip": 0.11,
+      "windspeed": 16,
       "code": 63
     },
     {
       "date": "2026-12-07",
-      "high": 62,
-      "low": 43,
-      "precip": 0.52,
-      "windspeed": 22,
+      "high": 64,
+      "low": 36,
+      "precip": 0.7,
+      "windspeed": 21,
       "code": 63
     },
     {
       "date": "2026-12-08",
-      "high": 50,
-      "low": 40,
+      "high": 49,
+      "low": 34,
       "precip": 0.0,
-      "windspeed": 10,
+      "windspeed": 11,
       "code": 0
     },
     {
       "date": "2026-12-09",
-      "high": 48,
+      "high": 50,
       "low": 42,
       "precip": 0.0,
-      "windspeed": 16,
+      "windspeed": 11,
       "code": 3
     },
     {
       "date": "2026-12-10",
-      "high": 46,
-      "low": 42,
-      "precip": 0.45,
-      "windspeed": 17,
-      "code": 63
+      "high": 49,
+      "low": 43,
+      "precip": 0.02,
+      "windspeed": 10,
+      "code": 51
     },
     {
       "date": "2026-12-11",
-      "high": 45,
-      "low": 36,
-      "precip": 1.6,
-      "windspeed": 23,
-      "code": 73
+      "high": 48,
+      "low": 43,
+      "precip": 0.01,
+      "windspeed": 14,
+      "code": 51
+    },
+    {
+      "date": "2026-12-12",
+      "high": 48,
+      "low": 40,
+      "precip": 0.0,
+      "windspeed": 16,
+      "code": 1
     }
   ],
   "avg_pace_sec": 568.9,
@@ -2542,5 +2542,5 @@
     "Z5": 0
   },
   "max_hr": 190,
-  "advice": "**Fitness Assessment** \u2014 Tom, your aerobic base is looking remarkably solid, highlighted by your HR trending down by 10 bpm over your last 6 runs while holding a comfortable 9:00\u20139:30/mi pace. Your 16.51-mile run on Oct 3rd (\u201cRich Girl\u201d) at a 9:47/mi pace with an average HR of 152 bpm (firmly in Z2) proves your endurance is right where it needs to be. Based on your recent data, Riegel predicts a very respectable 4:18:57 marathon finish time (averaging 9:28/mi).\n\n**This Week's Focus** \u2014 Today\u2019s scheduled 2-mile run calls for an easy, conversational Z2 effort to shake off the rainy elements, keeping your heart rate well under your 154 bpm ceiling. Tuesday and Wednesday feature short 3-mile and 2-mile runs where you should maintain that same easy Z2 discipline (aiming for around a 9:30\u201310:00/mi pace, similar to your 11:36/mi shakeout or 10:14/mi taper runs). Since the NYC Marathon actually took place a month ago on November 1st, use these short maintenance miles to ease back into a normal routine without overexerting.\n\n**Key Priorities** \u2014 \n* Keep all easy recovery miles strictly in Z2, capping your heart rate below the 154 bpm threshold.\n* Prioritize dry gear and proper warm-ups, as today and tomorrow bring steady rain and high humidity (64F dropping to 52F).\n* Listen to your body and focus on consistency over intensity as you transition into your post-marathon recovery and base-building phase.\n\n**Watch Out For** \u2014 Watch out for the nasty weather forecasted for the next few days\u2014specifically today's rain and the high 22\u201323mph winds hitting on Monday and Thursday\u2014which can trick you into running too fast or getting chilled post-run. \n\n**Upcoming Milestones** \u2014 Look forward to Tuesday, December 8th, when the rain clears up for crisp, clear skies (High 50F / Low 40F) and mild 10mph winds, offering the perfect conditions for a refreshing outdoor run."
+  "advice": "**Fitness Assessment**\nTom, your aerobic base heading into this post-race recovery period is rock solid, anchored by a consistent Z2 heart rate averaging in the mid-140s across your 16.5-mile and 13.5-mile long runs (such as your 9:47/mi pace at 152 bpm on Oct 3). Your Riegel-predicted marathon finish time sits at 4:18:57 (9:28/mi pace), proving that your training under Hal Higdon Novice 2 successfully built your endurance. Furthermore, your HR trending down by 10 bpm over your final six pre-race runs highlights excellent physiological adaptation.\n\n**This Week's Focus**\nSince today marks five weeks *after* the NYC Marathon (Nov 1), this week's scheduled Novice 2 taper/race-week template serves as a light post-season recovery structure: short, low-stress outings like Tuesday's 3-miler and Wednesday's 2-miler. Keep your easy efforts strictly in Z2 below 154 bpm, targeting a relaxed conversational pace around 9:30 to 11:30/mi (matching your recent 11:36/mi shakeout). Treat today's \"Marathon\" slot on the schedule as a complete rest day or an easy walk given the rainy 53\u00b0F weather and post-race status.\n\n**Key Priorities**\n\u2022 Keep all recovery miles strictly in Z2, maintaining your heart rate below the 154 bpm threshold (aim for an average around 128\u2013145 bpm).\n\u2022 Respect the weather: with high winds (up to 21 mph) and rain forecasted for NYC early this week, prioritize treadmill options or gear up appropriately to avoid a post-season cold.\n\u2022 Listen to your body and honor the rest days (Monday, Thursday, Friday) to fully absorb the massive physical toll of your 18-week build.\n\n**Watch Out For**\nThe primary red flag is residual fatigue or post-race mental burnout; forcing runs through heavy rain and high winds (like Monday's 16mph and Tuesday's 21mph gusts) while recovering from a marathon increases your injury risk. \n\n**Upcoming Milestones**\nLook forward to setting a fresh off-season training baseline next week as you map out your early 2027 running goals and transition into a fun, low-pressure base-building phase."
 }
