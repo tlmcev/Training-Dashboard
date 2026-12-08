@@ -17,10 +17,10 @@
 ## AI Coach Snapshot
 
 **Fitness Assessment**
-Tom, your aerobic base heading into this post-race recovery period is rock solid, anchored by a consistent Z2 heart rate averaging in the mid-140s across your 16.5-mile and 13.5-mile long runs (such as your 9:47/mi pace at 152 bpm on Oct 3). Your Riegel-predicted marathon finish time sits at 4:18:57 (9:28/mi pace), proving that your training under Hal Higdon Novice 2 successfully built your endurance. Furthermore, your HR trending down by 10 bpm over your final six pre-race runs highlights excellent physiological adaptation.
+Tom, your aerobic base is looking remarkably solid; across your final build weeks, you logged miles consistently at a comfortable 9:07 to 9:47/mi pace while keeping your average heart rate locked firmly in Zone 2 (under 154 bpm). Notably, your heart rate trended down by 10 bpm over your last six runs, proving fantastic cardiovascular adaptation right when it mattered most for race day. Your power output has stayed exceptionally steady around 250–265W, showcasing great efficiency as you adapted to demanding elevation profiles like the +1,025ft on "Rich Girl."
 
 **This Week's Focus**
-Since today marks five weeks *after* the NYC Marathon (Nov 1), this week's scheduled Novice 2 taper/race-week template serves as a light post-season recovery structure: short, low-stress outings like Tuesday's 3-miler and Wednesday's 2-miler. Keep your easy efforts strictly in Z2 below 154 bpm, targeting a relaxed conversational pace around 9:30 to 11:30/mi (matching your recent 11:36/mi shakeout). Treat today's "Marathon" slot on the schedule as a complete rest day or an easy walk given the rainy 53°F weather and post-race status.
+Since the NYC Marathon was back on November 1st, we are now in your post-race recovery and base-reset phase following Hal Higdon Novice 2. Today's 3-mile run and tomorrow's 2-mile run should be pure recovery efforts, keeping your pace around 10:30–11:00/mi and strictly below your 154 bpm Zone 2 ceiling. Saturday's 2-mile shakeout will serve as a gentle cardiovascular check-in, keeping your HR low and letting your legs remember the rhythm without any intensity.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Since today marks five weeks *after* the NYC Marathon (Nov 1), this week's sched
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-06 18:57:15 UTC | Run ID: 47688367324*
+*Last updated: 2026-12-08 00:07:48 UTC | Run ID: 47950866630*
