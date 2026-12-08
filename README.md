@@ -17,10 +17,10 @@
 ## AI Coach Snapshot
 
 **Fitness Assessment**
-Tom, your aerobic base is looking remarkably solid; across your final build weeks, you logged miles consistently at a comfortable 9:07 to 9:47/mi pace while keeping your average heart rate locked firmly in Zone 2 (under 154 bpm). Notably, your heart rate trended down by 10 bpm over your last six runs, proving fantastic cardiovascular adaptation right when it mattered most for race day. Your power output has stayed exceptionally steady around 250–265W, showcasing great efficiency as you adapted to demanding elevation profiles like the +1,025ft on "Rich Girl."
+Tom, your aerobic engine is in a great place following your strong build into the NYC Marathon on November 1, highlighted by your 16.51-mile effort at a 9:47/mi pace while keeping your average heart rate at 152 bpm firmly in Z2. Your recent data shows fantastic aerobic adaptation, with your average heart rate trending down by 10 bpm over your last six runs despite maintaining steady output. Based on your Riegel prediction, your current baseline puts you at a 9:28/mi average pace, translating to a projected 4:18:57 marathon finish.
 
 **This Week's Focus**
-Since the NYC Marathon was back on November 1st, we are now in your post-race recovery and base-reset phase following Hal Higdon Novice 2. Today's 3-mile run and tomorrow's 2-mile run should be pure recovery efforts, keeping your pace around 10:30–11:00/mi and strictly below your 154 bpm Zone 2 ceiling. Saturday's 2-mile shakeout will serve as a gentle cardiovascular check-in, keeping your HR low and letting your legs remember the rhythm without any intensity.
+Since you successfully completed your marathon cycle over a month ago, this week is all about easy, low-stress recovery mileage with a total planned volume of 7 miles. Your Tuesday, Wednesday, and Saturday runs (3m, 2m, and 2m respectively) should be kept exceptionally relaxed at an easy conversational pace. Target a Zone 2 heart rate strictly below 154 bpm, letting your body absorb past work without pushing for speed. 
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Since the NYC Marathon was back on November 1st, we are now in your post-race re
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-08 00:07:48 UTC | Run ID: 47950866630*
+*Last updated: 2026-12-08 22:07:45 UTC | Run ID: 48172910041*
