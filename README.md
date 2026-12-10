@@ -17,10 +17,10 @@
 ## AI Coach Snapshot
 
 **Fitness Assessment**
-Tom, your aerobic engine is in a great place following your strong build into the NYC Marathon on November 1, highlighted by your 16.51-mile effort at a 9:47/mi pace while keeping your average heart rate at 152 bpm firmly in Z2. Your recent data shows fantastic aerobic adaptation, with your average heart rate trending down by 10 bpm over your last six runs despite maintaining steady output. Based on your Riegel prediction, your current baseline puts you at a 9:28/mi average pace, translating to a projected 4:18:57 marathon finish.
+Tom, your aerobic base is looking remarkably solid, as evidenced by your heart rate trending down by 10 bpm over your final preparation runs while maintaining steady Z2 efforts (averaging 142–152 bpm). Your peak long runs like "Rich Girl" (16.51 mi at 9:47/mi) and "Let's Go Crazy" (13.57 mi at 9:39/mi) successfully built your endurance within your target max HR of 190. Based on your training data, Riegel predicts a very respectable 4:18:57 marathon finish time at an average pace of 9:28/mi.
 
 **This Week's Focus**
-Since you successfully completed your marathon cycle over a month ago, this week is all about easy, low-stress recovery mileage with a total planned volume of 7 miles. Your Tuesday, Wednesday, and Saturday runs (3m, 2m, and 2m respectively) should be kept exceptionally relaxed at an easy conversational pace. Target a Zone 2 heart rate strictly below 154 bpm, letting your body absorb past work without pushing for speed. 
+Since the NYC Marathon was on November 1 and today is December 10, you are currently well into your post-race off-season recovery rather than Week 18. Your focus this week should remain entirely on gentle movement, allowing your body to fully absorb the massive effort of your 16.5-mile peak weeks and the race itself. Keep your short 2-3 mile jogs strictly conversational and easy to let those legs completely heal.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Since you successfully completed your marathon cycle over a month ago, this week
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-08 22:07:45 UTC | Run ID: 48172910041*
+*Last updated: 2026-12-10 01:09:58 UTC | Run ID: 48446047008*
