@@ -16,12 +16,12 @@
 
 ## AI Coach Snapshot
 
+Tom, here is your coaching brief for today, Friday, December 11, 2026. 
+
 **Fitness Assessment**
-Tom, your aerobic base is looking remarkably solid, as evidenced by your heart rate trending down by 10 bpm over your final preparation runs while maintaining steady Z2 efforts (averaging 142–152 bpm). Your peak long runs like "Rich Girl" (16.51 mi at 9:47/mi) and "Let's Go Crazy" (13.57 mi at 9:39/mi) successfully built your endurance within your target max HR of 190. Based on your training data, Riegel predicts a very respectable 4:18:57 marathon finish time at an average pace of 9:28/mi.
+Your aerobic base is in a strong place, underscored by a steady Z2 heart rate average hovering around 144-152 bpm across your longer efforts like your 16.51-mile run at a 9:47/mi pace ("Rich Girl"). Your recent data shows a fantastic downward trend in HR of about 10 bpm over your last six runs, proving your cardiovascular system is adapting efficiently. Based on your Riegel predictions, your projected marathon finish sits right around 4:18:57 with an average pace of 9:28/mi.
 
 **This Week's Focus**
-Since the NYC Marathon was on November 1 and today is December 10, you are currently well into your post-race off-season recovery rather than Week 18. Your focus this week should remain entirely on gentle movement, allowing your body to fully absorb the massive effort of your 16.5-mile peak weeks and the race itself. Keep your short 2-3 mile jogs strictly conversational and easy to let those legs completely heal.
-
 
 *[Read full coaching advice →](./latest_advice.txt)*
 
@@ -51,4 +51,4 @@ Since the NYC Marathon was on November 1 and today is December 10, you are curre
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-10 01:09:58 UTC | Run ID: 48446047008*
+*Last updated: 2026-12-11 03:58:32 UTC | Run ID: 48709731634*
