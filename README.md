@@ -16,12 +16,12 @@
 
 ## AI Coach Snapshot
 
-Tom, here is your coaching brief for today, Friday, December 11, 2026. 
-
 **Fitness Assessment**
-Your aerobic base is in a strong place, underscored by a steady Z2 heart rate average hovering around 144-152 bpm across your longer efforts like your 16.51-mile run at a 9:47/mi pace ("Rich Girl"). Your recent data shows a fantastic downward trend in HR of about 10 bpm over your last six runs, proving your cardiovascular system is adapting efficiently. Based on your Riegel predictions, your projected marathon finish sits right around 4:18:57 with an average pace of 9:28/mi.
+Tom, your aerobic base is looking remarkably solid following your training block, highlighted by a stellar 16.51-mile run at a 9:47/mi pace while keeping your average heart rate tightly controlled at 152 bpm in Z2. Your recent data shows a fantastic aerobic adaptation trend, with your heart rate dropping roughly 10 bpm over your last six runs despite maintaining steady output around 250-265W. Based on Riegel's formula from your recent efforts, you're currently tracking toward a very respectable predicted marathon finish of around 4:18:57 at a 9:28/mi average pace.
 
 **This Week's Focus**
+Since the NYC Marathon actually took place six weeks ago on November 1st, your plan this week is all about short, restorative shakeouts rather than peak race-week mileage—starting with a 3-mile run on Tuesday and 2-mile runs on Wednesday and Saturday. Keep all of these maintenance miles strictly conversational and easy, targeting your Zone 2 heart rate range below 154 bpm. Expect crisp, overcast weather with temperatures hovering in the upper 40s to mid-50s, so dress in light layers to comfortably manage your body temperature.
+
 
 *[Read full coaching advice →](./latest_advice.txt)*
 
@@ -51,4 +51,4 @@ Your aerobic base is in a strong place, underscored by a steady Z2 heart rate av
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-11 03:58:32 UTC | Run ID: 48709731634*
+*Last updated: 2026-12-12 03:50:05 UTC | Run ID: 48927298507*

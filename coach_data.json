@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:58:32",
+  "updated_at": "2026-12-12 03:50:05",
   "current_week": 18,
   "phase": "training",
   "days_to_plan_start": 0,
@@ -2439,59 +2439,59 @@
   ],
   "weather": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "high": 51,
-      "low": 37,
+      "low": 40,
       "precip": 0.0,
-      "windspeed": 7,
+      "windspeed": 12,
       "code": 3
     },
     {
-      "date": "2026-12-11",
-      "high": 49,
-      "low": 39,
-      "precip": 0.02,
-      "windspeed": 10,
-      "code": 51
-    },
-    {
       "date": "2026-12-12",
-      "high": 46,
-      "low": 34,
+      "high": 48,
+      "low": 36,
       "precip": 0.0,
       "windspeed": 12,
       "code": 3
     },
     {
       "date": "2026-12-13",
-      "high": 52,
-      "low": 42,
+      "high": 55,
+      "low": 35,
       "precip": 0.0,
-      "windspeed": 9,
+      "windspeed": 12,
       "code": 3
     },
     {
       "date": "2026-12-14",
       "high": 58,
       "low": 48,
-      "precip": 1.38,
-      "windspeed": 26,
-      "code": 81
+      "precip": 0.87,
+      "windspeed": 31,
+      "code": 80
     },
     {
       "date": "2026-12-15",
       "high": 60,
-      "low": 40,
-      "precip": 0.04,
-      "windspeed": 18,
-      "code": 51
+      "low": 47,
+      "precip": 0.07,
+      "windspeed": 16,
+      "code": 53
     },
     {
       "date": "2026-12-16",
-      "high": 42,
-      "low": 36,
+      "high": 47,
+      "low": 39,
+      "precip": 0.02,
+      "windspeed": 16,
+      "code": 51
+    },
+    {
+      "date": "2026-12-17",
+      "high": 43,
+      "low": 37,
       "precip": 0.0,
-      "windspeed": 15,
+      "windspeed": 13,
       "code": 3
     }
   ],
@@ -2542,5 +2542,5 @@
     "Z5": 0
   },
   "max_hr": 190,
-  "advice": "Tom, here is your coaching brief for today, Friday, December 11, 2026. \n\n**Fitness Assessment**\nYour aerobic base is in a strong place, underscored by a steady Z2 heart rate average hovering around 144-152 bpm across your longer efforts like your 16.51-mile run at a 9:47/mi pace (\"Rich Girl\"). Your recent data shows a fantastic downward trend in HR of about 10 bpm over your last six runs, proving your cardiovascular system is adapting efficiently. Based on your Riegel predictions, your projected marathon finish sits right around 4:18:57 with an average pace of 9:28/mi.\n\n**This Week's Focus**\nSince the NYC Marathon was back on November 1, you are currently in a well-deserved off-season recovery phase rather than Week 18 of the build. Keep your mileage light and fun this week, utilizing your prescribed short 2-to-3-mile shakeouts to simply enjoy the movement. Target an easy Z2 heart rate below 154 bpm and let your pace settle naturally around your comfortable 9:30\u201311:00/mi recovery range.\n\n**Key Priorities**\n* **Cap Your Heart Rate:** Keep all recovery and easy runs strictly in Zone 2, making sure your HR stays below the 154 bpm threshold.\n* **Listen to Your Joints:** Focus on recovery and cross-training as your body absorbs the cumulative impact from your late-October peak training blocks.\n* **Prioritize Nutrition & Sleep:** Use this downtime to replenish glycogen stores and allow deep muscle repair after months of heavy mileage.\n\n**Watch Out For**\nWatch out for lingering post-marathon fatigue or mental burnout\u2014pushing too hard too soon during this off-season phase can derail your recovery before your next cycle even starts.\n\n**Upcoming Milestones**\nLook forward to completely resetting your baseline over the next few weeks so you can start planning your spring race calendar with a fully recovered and stronger engine!"
+  "advice": "**Fitness Assessment**\nTom, your aerobic base is looking remarkably solid following your training block, highlighted by a stellar 16.51-mile run at a 9:47/mi pace while keeping your average heart rate tightly controlled at 152 bpm in Z2. Your recent data shows a fantastic aerobic adaptation trend, with your heart rate dropping roughly 10 bpm over your last six runs despite maintaining steady output around 250-265W. Based on Riegel's formula from your recent efforts, you're currently tracking toward a very respectable predicted marathon finish of around 4:18:57 at a 9:28/mi average pace.\n\n**This Week's Focus**\nSince the NYC Marathon actually took place six weeks ago on November 1st, your plan this week is all about short, restorative shakeouts rather than peak race-week mileage\u2014starting with a 3-mile run on Tuesday and 2-mile runs on Wednesday and Saturday. Keep all of these maintenance miles strictly conversational and easy, targeting your Zone 2 heart rate range below 154 bpm. Expect crisp, overcast weather with temperatures hovering in the upper 40s to mid-50s, so dress in light layers to comfortably manage your body temperature.\n\n**Key Priorities**\n* Keep your heart rate strictly below 154 bpm on all of this week's easy runs to ensure proper recovery and low-stress aerobic maintenance.\n* Maintain a relaxed, comfortable cadence and resist the urge to push the pace on your short 2-to-3-mile outings\u2014let your body fully absorb the past weeks of training.\n\n**Watch Out For**\nThe primary red flag to watch out for is post-race blues or the temptation to jump right back into high-mileage training too quickly after completing the marathon block; give your body the grace of these low-mileage weeks to fully repair.\n\n**Upcoming Milestones**\nLook forward to establishing a fresh, exciting multi-week off-season base-building plan once you've fully recovered and are ready to map out your next big racing goal for 2027!"
 }
