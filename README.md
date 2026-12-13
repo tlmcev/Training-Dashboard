@@ -17,10 +17,10 @@
 ## AI Coach Snapshot
 
 **Fitness Assessment**
-Tom, your aerobic base is looking remarkably solid following your training block, highlighted by a stellar 16.51-mile run at a 9:47/mi pace while keeping your average heart rate tightly controlled at 152 bpm in Z2. Your recent data shows a fantastic aerobic adaptation trend, with your heart rate dropping roughly 10 bpm over your last six runs despite maintaining steady output around 250-265W. Based on Riegel's formula from your recent efforts, you're currently tracking toward a very respectable predicted marathon finish of around 4:18:57 at a 9:28/mi average pace.
+Tom, your aerobic base heading into the post-marathon recovery period is rock solid, highlighted by your steady Z2 management where your heart rate averaged a controlled 142 bpm during "New York State of Mind" at a 10:14/mi pace. Across your buildup—including that 16.51-mile effort ("Rich Girl") averaging 251W and 152 bpm—your cardiovascular system showed brilliant efficiency with HR trending down 10 bpm over your final stretch. Riegel’s formula pegged your potential finish right around 4:18:57, reflecting the disciplined execution of your Novice 2 cycle.
 
 **This Week's Focus**
-Since the NYC Marathon actually took place six weeks ago on November 1st, your plan this week is all about short, restorative shakeouts rather than peak race-week mileage—starting with a 3-mile run on Tuesday and 2-mile runs on Wednesday and Saturday. Keep all of these maintenance miles strictly conversational and easy, targeting your Zone 2 heart rate range below 154 bpm. Expect crisp, overcast weather with temperatures hovering in the upper 40s to mid-50s, so dress in light layers to comfortably manage your body temperature.
+Since today marks the completion of your marathon and you are transitioning into a true off-season recovery phase, this week’s short mileage (3m Tuesday, 2m Wednesday, 2m Saturday) should serve purely as active flush-out runs. Keep all three efforts strictly in Z1/Z2 recovery territory, targeting a relaxed heart rate well below your 154 bpm ceiling and comfortable paces slower than 10:30/mi. Treat Thursday, Friday, and Monday as total rest days to let your legs fully absorb the toll of race day.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Since the NYC Marathon actually took place six weeks ago on November 1st, your p
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-12 03:50:05 UTC | Run ID: 48927298507*
+*Last updated: 2026-12-13 02:26:55 UTC | Run ID: 49056373846*
