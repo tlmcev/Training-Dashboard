@@ -16,12 +16,12 @@
 
 ## AI Coach Snapshot
 
-**Fitness Assessment**
-Tom, your aerobic base heading into the post-marathon recovery period is rock solid, highlighted by your steady Z2 management where your heart rate averaged a controlled 142 bpm during "New York State of Mind" at a 10:14/mi pace. Across your buildup—including that 16.51-mile effort ("Rich Girl") averaging 251W and 152 bpm—your cardiovascular system showed brilliant efficiency with HR trending down 10 bpm over your final stretch. Riegel’s formula pegged your potential finish right around 4:18:57, reflecting the disciplined execution of your Novice 2 cycle.
+Tom, looking back at your data from the final buildup weeks leading up to the November 1st NYC Marathon, your aerobic engine was in phenomenal shape. On October 24th ("New York Groove"), you hammered 6.92 miles at a blistering 9:23/mi pace while keeping your average heart rate at 144 bpm comfortably inside Zone 2. Your heart rate trended down by 10 bpm over your final six runs, proving exceptional cardiovascular adaptation right when it mattered most.
 
-**This Week's Focus**
-Since today marks the completion of your marathon and you are transitioning into a true off-season recovery phase, this week’s short mileage (3m Tuesday, 2m Wednesday, 2m Saturday) should serve purely as active flush-out runs. Keep all three efforts strictly in Z1/Z2 recovery territory, targeting a relaxed heart rate well below your 154 bpm ceiling and comfortable paces slower than 10:30/mi. Treat Thursday, Friday, and Monday as total rest days to let your legs fully absorb the toll of race day.
+This week's Hal Higdon Novice 2 taper calls for very light mileage: a 3-mile run on Tuesday, a 2-mile run on Wednesday, and a final 2-mile loosen-up on Saturday before race day on Sunday. Keep all of these short efforts strictly in Zone 2, targeting an easy conversational pace well below your 154 bpm ceiling and soaking in the taper freshness. 
 
+**Key Priorities**
+• Keep all shakeout and taper runs strictly below your 154 bpm Z2 ceiling, utilizing the heavy rain and 23 mph winds on Monday/Tuesday to prioritize indoor treadmill miles if needed.
 
 *[Read full coaching advice →](./latest_advice.txt)*
 
@@ -51,4 +51,4 @@ Since today marks the completion of your marathon and you are transitioning into
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-13 02:26:55 UTC | Run ID: 49056373846*
+*Last updated: 2026-12-14 02:14:03 UTC | Run ID: 49196984793*
