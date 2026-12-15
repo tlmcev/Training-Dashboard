@@ -16,12 +16,12 @@
 
 ## AI Coach Snapshot
 
-Tom, looking back at your data from the final buildup weeks leading up to the November 1st NYC Marathon, your aerobic engine was in phenomenal shape. On October 24th ("New York Groove"), you hammered 6.92 miles at a blistering 9:23/mi pace while keeping your average heart rate at 144 bpm comfortably inside Zone 2. Your heart rate trended down by 10 bpm over your final six runs, proving exceptional cardiovascular adaptation right when it mattered most.
+**Fitness Assessment**
+Tom, your aerobic base is looking remarkably strong, highlighted by your heart rate trending down by 10 bpm over your last six runs despite consistent pacing. During your 16.51-mile effort for “Rich Girl” on October 3, you maintained a solid 9:47/mi pace at an average of 152 bpm while handling 1,025 feet of elevation. Your Riegel-predicted marathon finish time sits right at 4:18:57 based on your recent 9:28/mi average training paces and efficient Z2 dominance (74%).
 
-This week's Hal Higdon Novice 2 taper calls for very light mileage: a 3-mile run on Tuesday, a 2-mile run on Wednesday, and a final 2-mile loosen-up on Saturday before race day on Sunday. Keep all of these short efforts strictly in Zone 2, targeting an easy conversational pace well below your 154 bpm ceiling and soaking in the taper freshness. 
+**This Week's Focus**
+Since the NYC Marathon actually took place on November 1 and we are now in mid-December recovery/base mode, we are modifying this final "taper" framework into light, low-stress movement. Your Tuesday (3m), Wednesday (2m), and Saturday (2m) runs should strictly serve as easy flush-out miles keeping your heart rate comfortably below your 154 bpm Z2 ceiling. Expect wet and breezy conditions today at 63°F with 13mph winds, followed by cooler 52°F drizzle on Wednesday, so dress accordingly and prioritize comfort over pace.
 
-**Key Priorities**
-• Keep all shakeout and taper runs strictly below your 154 bpm Z2 ceiling, utilizing the heavy rain and 23 mph winds on Monday/Tuesday to prioritize indoor treadmill miles if needed.
 
 *[Read full coaching advice →](./latest_advice.txt)*
 
@@ -51,4 +51,4 @@ This week's Hal Higdon Novice 2 taper calls for very light mileage: a 3-mile run
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-14 02:14:03 UTC | Run ID: 49196984793*
+*Last updated: 2026-12-15 08:05:30 UTC | Run ID: 49493913012*
