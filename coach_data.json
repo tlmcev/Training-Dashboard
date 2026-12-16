@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 08:05:30",
+  "updated_at": "2026-12-16 04:53:09",
   "current_week": 18,
   "phase": "training",
   "days_to_plan_start": 0,
@@ -2441,33 +2441,33 @@
     {
       "date": "2026-12-15",
       "high": 63,
-      "low": 52,
-      "precip": 0.98,
+      "low": 53,
+      "precip": 0.14,
       "windspeed": 13,
-      "code": 65
+      "code": 61
     },
     {
       "date": "2026-12-16",
-      "high": 52,
-      "low": 36,
-      "precip": 0.06,
+      "high": 54,
+      "low": 33,
+      "precip": 0.16,
       "windspeed": 18,
-      "code": 53
+      "code": 61
     },
     {
       "date": "2026-12-17",
-      "high": 44,
-      "low": 36,
+      "high": 42,
+      "low": 32,
       "precip": 0.0,
-      "windspeed": 14,
-      "code": 2
+      "windspeed": 10,
+      "code": 1
     },
     {
       "date": "2026-12-18",
       "high": 46,
       "low": 39,
       "precip": 0.0,
-      "windspeed": 11,
+      "windspeed": 14,
       "code": 3
     },
     {
@@ -2475,23 +2475,23 @@
       "high": 42,
       "low": 36,
       "precip": 0.0,
-      "windspeed": 8,
+      "windspeed": 10,
       "code": 3
     },
     {
       "date": "2026-12-20",
-      "high": 41,
-      "low": 38,
+      "high": 44,
+      "low": 35,
       "precip": 0.0,
       "windspeed": 12,
       "code": 3
     },
     {
       "date": "2026-12-21",
-      "high": 44,
-      "low": 37,
+      "high": 48,
+      "low": 40,
       "precip": 0.0,
-      "windspeed": 19,
+      "windspeed": 12,
       "code": 3
     }
   ],
@@ -2542,5 +2542,5 @@
     "Z5": 0
   },
   "max_hr": 190,
-  "advice": "**Fitness Assessment**\nTom, your aerobic base is looking remarkably strong, highlighted by your heart rate trending down by 10 bpm over your last six runs despite consistent pacing. During your 16.51-mile effort for \u201cRich Girl\u201d on October 3, you maintained a solid 9:47/mi pace at an average of 152 bpm while handling 1,025 feet of elevation. Your Riegel-predicted marathon finish time sits right at 4:18:57 based on your recent 9:28/mi average training paces and efficient Z2 dominance (74%).\n\n**This Week's Focus**\nSince the NYC Marathon actually took place on November 1 and we are now in mid-December recovery/base mode, we are modifying this final \"taper\" framework into light, low-stress movement. Your Tuesday (3m), Wednesday (2m), and Saturday (2m) runs should strictly serve as easy flush-out miles keeping your heart rate comfortably below your 154 bpm Z2 ceiling. Expect wet and breezy conditions today at 63\u00b0F with 13mph winds, followed by cooler 52\u00b0F drizzle on Wednesday, so dress accordingly and prioritize comfort over pace.\n\n**Key Priorities**\n\u2022 Keep your heart rate strictly below 154 bpm during all three short runs this week to protect your aerobic recovery.\n\u2022 Focus on light, easy movement and monitor how your legs respond to the damp 13\u201318 mph winds forecasted for Tuesday and Wednesday.\n\u2022 Treat these short 2-to-3-mile outings as pure maintenance, letting go of any pace expectations and focusing purely on smooth cadence.\n\n**Watch Out For**\nWatch out for slick pavement and gusty winds up to 18 mph on Wednesday, which can trick you into exerting more effort than intended\u2014keep your wattage and heart rate low even if your feet feel sluggish.\n\n**Upcoming Milestones**\nLook forward to wrapping up this recovery week and transitioning into a structured off-season base-building block where you can build safely toward your next big racing goal."
+  "advice": "**Fitness Assessment**\nTom, your aerobic base is looking remarkably solid, highlighted by a notable drop in heart rate by about 10 bpm over your final weeks of training. Your peak long run of 16.51 miles (\"Rich Girl\") at a steady 9:47/mi pace kept you comfortably in Zone 2 with an average HR of 152 bpm, and your Riegel prediction safely positions you for a sub-4:20 marathon finish. \n\n**This Week's Focus**\nFollowing the Hal Higdon Novice 2 tapering schedule for Week 18, today's 2-mile run should be an easy Z2 effort kept strictly below 154 bpm at an effortless conversational pace. Saturday's final 2-mile pre-race shakeout should mirror Tuesday's target, ensuring your legs stay fresh and your heart rate remains deeply anchored in Zone 2 ahead of Sunday's big race.\n\n**Key Priorities**\n\u2022 Strictly cap all easy run heart rates below your 154 bpm Z2 ceiling, even when your legs feel tempted to push faster.\n\u2022 Maintain a relaxed cadence and keep your output around 230\u2013260W to conserve precious glycogen reserves.\n\n**Watch Out For**\nThe rainy and brisk conditions today (High 54\u00b0F / Low 33\u00b0F with 18mph winds) mean you need to dress in appropriate moisture-wicking layers to prevent core cooling before your warmup even begins.\n\n**Upcoming Milestones**\nYou have the 2026 NYC Marathon this Sunday, November 1st\u2014the culmination of all those heavy mileage weeks and your chance to conquer the five boroughs!"
 }

@@ -17,10 +17,10 @@
 ## AI Coach Snapshot
 
 **Fitness Assessment**
-Tom, your aerobic base is looking remarkably strong, highlighted by your heart rate trending down by 10 bpm over your last six runs despite consistent pacing. During your 16.51-mile effort for “Rich Girl” on October 3, you maintained a solid 9:47/mi pace at an average of 152 bpm while handling 1,025 feet of elevation. Your Riegel-predicted marathon finish time sits right at 4:18:57 based on your recent 9:28/mi average training paces and efficient Z2 dominance (74%).
+Tom, your aerobic base is looking remarkably solid, highlighted by a notable drop in heart rate by about 10 bpm over your final weeks of training. Your peak long run of 16.51 miles ("Rich Girl") at a steady 9:47/mi pace kept you comfortably in Zone 2 with an average HR of 152 bpm, and your Riegel prediction safely positions you for a sub-4:20 marathon finish. 
 
 **This Week's Focus**
-Since the NYC Marathon actually took place on November 1 and we are now in mid-December recovery/base mode, we are modifying this final "taper" framework into light, low-stress movement. Your Tuesday (3m), Wednesday (2m), and Saturday (2m) runs should strictly serve as easy flush-out miles keeping your heart rate comfortably below your 154 bpm Z2 ceiling. Expect wet and breezy conditions today at 63°F with 13mph winds, followed by cooler 52°F drizzle on Wednesday, so dress accordingly and prioritize comfort over pace.
+Following the Hal Higdon Novice 2 tapering schedule for Week 18, today's 2-mile run should be an easy Z2 effort kept strictly below 154 bpm at an effortless conversational pace. Saturday's final 2-mile pre-race shakeout should mirror Tuesday's target, ensuring your legs stay fresh and your heart rate remains deeply anchored in Zone 2 ahead of Sunday's big race.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Since the NYC Marathon actually took place on November 1 and we are now in mid-D
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-15 08:05:30 UTC | Run ID: 49493913012*
+*Last updated: 2026-12-16 04:53:09 UTC | Run ID: 49721803587*
