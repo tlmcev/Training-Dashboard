@@ -17,10 +17,10 @@
 ## AI Coach Snapshot
 
 **Fitness Assessment**
-Tom, your aerobic base is looking remarkably solid, highlighted by a notable drop in heart rate by about 10 bpm over your final weeks of training. Your peak long run of 16.51 miles ("Rich Girl") at a steady 9:47/mi pace kept you comfortably in Zone 2 with an average HR of 152 bpm, and your Riegel prediction safely positions you for a sub-4:20 marathon finish. 
+Tom, your aerobic base is looking solid coming out of your block, highlighted by your 16.51-mile effort on October 3rd at a 9:47/mi pace with an average HR of 152 bpm. Your recent runs show a great aerobic adaptation, with your heart rate trending down by 10 bpm over your last 6 outings. Looking at your data, you are sustaining an efficient 9:23/mi to 9:47/mi pace comfortably within Zone 2 (under 154 bpm). 
 
 **This Week's Focus**
-Following the Hal Higdon Novice 2 tapering schedule for Week 18, today's 2-mile run should be an easy Z2 effort kept strictly below 154 bpm at an effortless conversational pace. Saturday's final 2-mile pre-race shakeout should mirror Tuesday's target, ensuring your legs stay fresh and your heart rate remains deeply anchored in Zone 2 ahead of Sunday's big race.
+Today's 2-mile run calls for an easy Z2 effort, so keep your heart rate strictly below 154 bpm and aim for a comfortable 9:30–10:00/mi pace. Saturday's 2-mile shakeout should be treated the exact same way to keep your legs fresh without accumulating fatigue. Remember that today's weather in NYC brings cold rain and 18mph winds, so dress warmly and prioritize footing over speed.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Following the Hal Higdon Novice 2 tapering schedule for Week 18, today's 2-mile 
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-16 04:53:09 UTC | Run ID: 49721803587*
+*Last updated: 2026-12-16 20:04:53 UTC | Run ID: 49892317052*
