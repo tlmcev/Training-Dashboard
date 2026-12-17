@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 20:04:53",
+  "updated_at": "2026-12-17 16:59:26",
   "current_week": 18,
   "phase": "training",
   "days_to_plan_start": 0,
@@ -2437,64 +2437,7 @@
       "marathon_sec": 15384
     }
   ],
-  "weather": [
-    {
-      "date": "2026-12-16",
-      "high": 53,
-      "low": 32,
-      "precip": 0.24,
-      "windspeed": 18,
-      "code": 71
-    },
-    {
-      "date": "2026-12-17",
-      "high": 41,
-      "low": 32,
-      "precip": 0.0,
-      "windspeed": 9,
-      "code": 3
-    },
-    {
-      "date": "2026-12-18",
-      "high": 45,
-      "low": 32,
-      "precip": 0.0,
-      "windspeed": 15,
-      "code": 3
-    },
-    {
-      "date": "2026-12-19",
-      "high": 41,
-      "low": 35,
-      "precip": 0.0,
-      "windspeed": 10,
-      "code": 3
-    },
-    {
-      "date": "2026-12-20",
-      "high": 44,
-      "low": 36,
-      "precip": 0.0,
-      "windspeed": 15,
-      "code": 3
-    },
-    {
-      "date": "2026-12-21",
-      "high": 47,
-      "low": 37,
-      "precip": 0.0,
-      "windspeed": 12,
-      "code": 3
-    },
-    {
-      "date": "2026-12-22",
-      "high": 52,
-      "low": 42,
-      "precip": 0.0,
-      "windspeed": 8,
-      "code": 3
-    }
-  ],
+  "weather": [],
   "avg_pace_sec": 568.9,
   "predictions": {
     "5k": "26:57",
@@ -2542,5 +2485,5 @@
     "Z5": 0
   },
   "max_hr": 190,
-  "advice": "**Fitness Assessment**\nTom, your aerobic base is looking solid coming out of your block, highlighted by your 16.51-mile effort on October 3rd at a 9:47/mi pace with an average HR of 152 bpm. Your recent runs show a great aerobic adaptation, with your heart rate trending down by 10 bpm over your last 6 outings. Looking at your data, you are sustaining an efficient 9:23/mi to 9:47/mi pace comfortably within Zone 2 (under 154 bpm). \n\n**This Week's Focus**\nToday's 2-mile run calls for an easy Z2 effort, so keep your heart rate strictly below 154 bpm and aim for a comfortable 9:30\u201310:00/mi pace. Saturday's 2-mile shakeout should be treated the exact same way to keep your legs fresh without accumulating fatigue. Remember that today's weather in NYC brings cold rain and 18mph winds, so dress warmly and prioritize footing over speed.\n\n**Key Priorities**\n* Keep all easy runs strictly in Zone 2, making sure your heart rate stays under the 154 bpm ceiling.\n* Respect the taper and resist the urge to push the pace on your short 2-mile efforts today and Saturday.\n* Factor in the 53\u00b0F and 18mph winds for today's run by wearing a proper moisture-wicking layer to stay warm in the cold rain.\n\n**Watch Out For**\nWatch out for getting complacent with hydration and layering in today's messy weather\u2014cold rain combined with 18mph winds can rapidly drop your core temperature even on a short 2-mile jaunt. \n\n**Upcoming Milestones**\nLook forward to crossing the finish line and celebrating all the hard work you put into your 18-week Hal Higdon Novice 2 cycle!"
+  "advice": "### **Fitness Assessment**\nTom, your aerobic base is in fantastic shape, highlighted by a steady downward trend of 10 bpm in your heart rate over your last six runs despite solid weekly distances. Your recent 16.51-mile run (\u201cRich Girl\u201d) at a 9:47/mi pace with an average HR of 152 bpm solidly inside Zone 2 proves your endurance is peaking right where it needs to be. Furthermore, your Riegel-predicted marathon finish time of 4:18:57 (averaging a 9:28/mi pace) aligns brilliantly with your sustained training efforts, like your 13.57-mile effort at a 9:39/mi pace.\n\n### **This Week's Focus**\nSince today is Thursday, December 17, 2026, and your targeted NYC Marathon was back on November 1, 2026, we are well into your post-race recovery window rather than Week 18 of the buildup. However, if you are treating this week's throwback schedule\u2014featuring short 2-3 mile runs and a Saturday 2-miler\u2014as a light maintenance week, keep every step firmly in Zone 2 below 154 bpm. Aim for an easy, conversational recovery pace around 10:30 to 11:30/mi, mirroring your smooth NYC Marathon shakeout run.\n\n### **Key Priorities**\n* **Strict HR Control:** Keep all of this week's short runs strictly in Zone 2, making sure your average heart rate stays well below the 154 bpm threshold.\n* **Embrace Complete Rest:** Respect the scheduled rest days for Thursday and Friday to let your muscles fully repair from any lingering post-season mileage.\n* **Prioritize Form Over Speed:** Treat Saturday's 2-miler purely as a relaxed, feel-good jog with a cadence that feels natural and unforced.\n\n### **Watch Out For**\nThe primary calendar red flag is that today's date (December 17, 2026) is six weeks *after* the NYC Marathon (November 1, 2026), meaning you are looking at historical training data rather than an active pre-race taper. Ensure you aren't mentally or physically treating today as an active race week build-up, and give your body the proper off-season or base-building grace it deserves.\n\n### **Upcoming Milestones**\nLook forward to using this solid aerobic foundation\u2014built on months of disciplined Z2 training and strong long runs\u2014to map out your official off-season recovery milestones and set your sights on your next big starting line."
 }

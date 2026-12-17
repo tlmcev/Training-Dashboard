@@ -16,11 +16,11 @@
 
 ## AI Coach Snapshot
 
-**Fitness Assessment**
-Tom, your aerobic base is looking solid coming out of your block, highlighted by your 16.51-mile effort on October 3rd at a 9:47/mi pace with an average HR of 152 bpm. Your recent runs show a great aerobic adaptation, with your heart rate trending down by 10 bpm over your last 6 outings. Looking at your data, you are sustaining an efficient 9:23/mi to 9:47/mi pace comfortably within Zone 2 (under 154 bpm). 
+### **Fitness Assessment**
+Tom, your aerobic base is in fantastic shape, highlighted by a steady downward trend of 10 bpm in your heart rate over your last six runs despite solid weekly distances. Your recent 16.51-mile run (“Rich Girl”) at a 9:47/mi pace with an average HR of 152 bpm solidly inside Zone 2 proves your endurance is peaking right where it needs to be. Furthermore, your Riegel-predicted marathon finish time of 4:18:57 (averaging a 9:28/mi pace) aligns brilliantly with your sustained training efforts, like your 13.57-mile effort at a 9:39/mi pace.
 
-**This Week's Focus**
-Today's 2-mile run calls for an easy Z2 effort, so keep your heart rate strictly below 154 bpm and aim for a comfortable 9:30–10:00/mi pace. Saturday's 2-mile shakeout should be treated the exact same way to keep your legs fresh without accumulating fatigue. Remember that today's weather in NYC brings cold rain and 18mph winds, so dress warmly and prioritize footing over speed.
+### **This Week's Focus**
+Since today is Thursday, December 17, 2026, and your targeted NYC Marathon was back on November 1, 2026, we are well into your post-race recovery window rather than Week 18 of the buildup. However, if you are treating this week's throwback schedule—featuring short 2-3 mile runs and a Saturday 2-miler—as a light maintenance week, keep every step firmly in Zone 2 below 154 bpm. Aim for an easy, conversational recovery pace around 10:30 to 11:30/mi, mirroring your smooth NYC Marathon shakeout run.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Today's 2-mile run calls for an easy Z2 effort, so keep your heart rate strictly
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-16 20:04:53 UTC | Run ID: 49892317052*
+*Last updated: 2026-12-17 16:59:26 UTC | Run ID: 50107826823*
