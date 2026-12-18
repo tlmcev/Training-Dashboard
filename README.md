@@ -16,11 +16,11 @@
 
 ## AI Coach Snapshot
 
-### **Fitness Assessment**
-Tom, your aerobic base is in fantastic shape, highlighted by a steady downward trend of 10 bpm in your heart rate over your last six runs despite solid weekly distances. Your recent 16.51-mile run (“Rich Girl”) at a 9:47/mi pace with an average HR of 152 bpm solidly inside Zone 2 proves your endurance is peaking right where it needs to be. Furthermore, your Riegel-predicted marathon finish time of 4:18:57 (averaging a 9:28/mi pace) aligns brilliantly with your sustained training efforts, like your 13.57-mile effort at a 9:39/mi pace.
+**Fitness Assessment**
+Tom wrapped up his 18-week Hal Higdon Novice 2 cycle with fantastic aerobic conditioning, highlighted by a solid 16.51-mile long run ("Rich Girl") at a steady 9:47/mi pace while keeping his average heart rate at 152 bpm firmly in Z2. His recent taper runs show a great downward HR trend—such as his shakeout run averaging just 128 bpm at an 11:36/mi pace—demonstrating efficient recovery and strong physiological adaptation. Based on his training data, his Riegel prediction places his marathon capability right around a 4:18:57 finish (averaging 9:28/mi).
 
-### **This Week's Focus**
-Since today is Thursday, December 17, 2026, and your targeted NYC Marathon was back on November 1, 2026, we are well into your post-race recovery window rather than Week 18 of the buildup. However, if you are treating this week's throwback schedule—featuring short 2-3 mile runs and a Saturday 2-miler—as a light maintenance week, keep every step firmly in Zone 2 below 154 bpm. Aim for an easy, conversational recovery pace around 10:30 to 11:30/mi, mirroring your smooth NYC Marathon shakeout run.
+**This Week's Focus**
+Since today is December 18, 2026, and the NYC Marathon actually took place back on November 1, Tom is well into his post-race off-season, so we are shifting away from the final taper week schedule and focusing on easy maintenance and recovery. His short mid-week runs (3 miles on Tuesday, 2 miles on Wednesday) should be executed comfortably at a relaxed conversational pace well below his 154 bpm Z2 ceiling. Saturday's easy 2-miler serves as a gentle leg-loosener in the chilly 40-degree December weather, prioritizing movement over metrics.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Since today is Thursday, December 17, 2026, and your targeted NYC Marathon was b
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-17 16:59:26 UTC | Run ID: 50107826823*
+*Last updated: 2026-12-18 16:31:14 UTC | Run ID: 50338852579*
