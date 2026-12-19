@@ -16,11 +16,11 @@
 
 ## AI Coach Snapshot
 
-**Fitness Assessment**
-Tom wrapped up his 18-week Hal Higdon Novice 2 cycle with fantastic aerobic conditioning, highlighted by a solid 16.51-mile long run ("Rich Girl") at a steady 9:47/mi pace while keeping his average heart rate at 152 bpm firmly in Z2. His recent taper runs show a great downward HR trend—such as his shakeout run averaging just 128 bpm at an 11:36/mi pace—demonstrating efficient recovery and strong physiological adaptation. Based on his training data, his Riegel prediction places his marathon capability right around a 4:18:57 finish (averaging 9:28/mi).
+**Fitness Assessment**  
+Tom, you wrapped up your training block with brilliant aerobic consistency, averaging a 9:28/mi overall pace while keeping your heart rate anchored firmly in Zone 2 (averaging 142–152 bpm). Your 16.5-mile long run on October 3rd (+1025ft) and 13.5-mile effort on October 17th (+812ft) proved your endurance, holding a solid ~9:45/mi pace at ~251W. Most importantly, your heart rate trended down by 10 bpm over your final six runs, proving your aerobic engine adapted beautifully right on schedule.
 
-**This Week's Focus**
-Since today is December 18, 2026, and the NYC Marathon actually took place back on November 1, Tom is well into his post-race off-season, so we are shifting away from the final taper week schedule and focusing on easy maintenance and recovery. His short mid-week runs (3 miles on Tuesday, 2 miles on Wednesday) should be executed comfortably at a relaxed conversational pace well below his 154 bpm Z2 ceiling. Saturday's easy 2-miler serves as a gentle leg-loosener in the chilly 40-degree December weather, prioritizing movement over metrics.
+**This Week's Focus**  
+Since the NYC Marathon was back on November 1st, today's 2-mile shakeout run (Saturday, Dec 19) and tomorrow's 26.2-mile goal are in the rearview mirror, but we are maintaining a light maintenance rhythm. For your scheduled short runs this week (Tue 3m, Wed 2m, Sat 2m), keep your pace relaxed around 9:30–10:00/mi and strictly cap your heart rate below the Z2 ceiling of 154 bpm. Treat these strictly as flush-out miles in the cool 40–50 degree December air to keep your legs ticking over without adding fatigue.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Since today is December 18, 2026, and the NYC Marathon actually took place back 
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-18 16:31:14 UTC | Run ID: 50338852579*
+*Last updated: 2026-12-19 15:38:07 UTC | Run ID: 50505935943*
