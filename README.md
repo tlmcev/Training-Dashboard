@@ -16,11 +16,11 @@
 
 ## AI Coach Snapshot
 
-**Fitness Assessment**  
-Tom, you wrapped up your training block with brilliant aerobic consistency, averaging a 9:28/mi overall pace while keeping your heart rate anchored firmly in Zone 2 (averaging 142–152 bpm). Your 16.5-mile long run on October 3rd (+1025ft) and 13.5-mile effort on October 17th (+812ft) proved your endurance, holding a solid ~9:45/mi pace at ~251W. Most importantly, your heart rate trended down by 10 bpm over your final six runs, proving your aerobic engine adapted beautifully right on schedule.
+### **Fitness Assessment**
+Tom, your aerobic base is in fantastic shape following your Hal Higdon Novice 2 peak, highlighted by your 16.51-mile effort averaging 9:47/mi at 251W. Your heart rate has trended down by 10 bpm over recent runs while maintaining steady Z2 efficiency (averaging 142–152 bpm against a 190 max). Riegel's formula projects a strong 4:18:57 marathon capability based on your recent 9:28/mi average training pace.
 
-**This Week's Focus**  
-Since the NYC Marathon was back on November 1st, today's 2-mile shakeout run (Saturday, Dec 19) and tomorrow's 26.2-mile goal are in the rearview mirror, but we are maintaining a light maintenance rhythm. For your scheduled short runs this week (Tue 3m, Wed 2m, Sat 2m), keep your pace relaxed around 9:30–10:00/mi and strictly cap your heart rate below the Z2 ceiling of 154 bpm. Treat these strictly as flush-out miles in the cool 40–50 degree December air to keep your legs ticking over without adding fatigue.
+### **This Week's Focus**
+Since today is actually December 20, 2026—seven weeks *after* the NYC Marathon—this week is about post-race recovery and transitioning back into easy movement. Keep your Tuesday (3m) and Wednesday (2m) runs strictly conversational, targeting your Z2 ceiling below 154 bpm at an easy 10:00–11:00/mi pace. Your Saturday short run (2m) should feel completely relaxed as you shake off the holiday chill.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Since the NYC Marathon was back on November 1st, today's 2-mile shakeout run (Sa
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-19 15:38:07 UTC | Run ID: 50505935943*
+*Last updated: 2026-12-20 15:53:57 UTC | Run ID: 50646645916*
