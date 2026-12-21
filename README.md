@@ -16,11 +16,11 @@
 
 ## AI Coach Snapshot
 
-### **Fitness Assessment**
-Tom, your aerobic base is in fantastic shape following your Hal Higdon Novice 2 peak, highlighted by your 16.51-mile effort averaging 9:47/mi at 251W. Your heart rate has trended down by 10 bpm over recent runs while maintaining steady Z2 efficiency (averaging 142–152 bpm against a 190 max). Riegel's formula projects a strong 4:18:57 marathon capability based on your recent 9:28/mi average training pace.
+**Fitness Assessment**
+Tom, your aerobic engine is in a great place following your peak training block, highlighted by your 16.51-mile effort in October (“Rich Girl”) where you averaged 9:47/mi with an efficient 251W. Your heart rate has shown fantastic downward trends into Z2 (averaging 142-152 bpm), proving your cardiovascular efficiency is strengthening. Based on your Riegel predictions, you are primed for a robust 4:18:57 marathon pace (~9:28/mi) once you transition back into high mileage.
 
-### **This Week's Focus**
-Since today is actually December 20, 2026—seven weeks *after* the NYC Marathon—this week is about post-race recovery and transitioning back into easy movement. Keep your Tuesday (3m) and Wednesday (2m) runs strictly conversational, targeting your Z2 ceiling below 154 bpm at an easy 10:00–11:00/mi pace. Your Saturday short run (2m) should feel completely relaxed as you shake off the holiday chill.
+**This Week's Focus**
+Since the NYC Marathon has already passed, we are officially in an off-season base-maintenance phase following Hal Higdon Novice 2 Week 18 guidelines (totaling just 9 miles this week). Keep Tuesday (3m), Wednesday (2m), and Saturday (2m) strictly conversational and easy. Target your Zone 2 heart rate cap of <154 bpm while letting your pace comfortably settle around your natural 9:00–9:30/mi stride.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Since today is actually December 20, 2026—seven weeks *after* the NYC Marathon
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-20 15:53:57 UTC | Run ID: 50646645916*
+*Last updated: 2026-12-21 19:59:14 UTC | Run ID: 50886320243*
