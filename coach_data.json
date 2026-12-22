@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 19:59:14",
+  "updated_at": "2026-12-22 17:45:41",
   "current_week": 18,
   "phase": "training",
   "days_to_plan_start": 0,
@@ -2439,60 +2439,60 @@
   ],
   "weather": [
     {
-      "date": "2026-12-21",
-      "high": 54,
-      "low": 36,
-      "precip": 0.0,
-      "windspeed": 19,
-      "code": 3
-    },
-    {
       "date": "2026-12-22",
       "high": 46,
-      "low": 31,
+      "low": 33,
       "precip": 0.0,
-      "windspeed": 9,
+      "windspeed": 6,
       "code": 3
     },
     {
       "date": "2026-12-23",
-      "high": 56,
+      "high": 59,
       "low": 32,
-      "precip": 0.02,
-      "windspeed": 21,
-      "code": 51
+      "precip": 0.06,
+      "windspeed": 19,
+      "code": 61
     },
     {
       "date": "2026-12-24",
       "high": 58,
-      "low": 51,
-      "precip": 2.43,
-      "windspeed": 32,
-      "code": 80
+      "low": 47,
+      "precip": 2.42,
+      "windspeed": 29,
+      "code": 65
     },
     {
       "date": "2026-12-25",
-      "high": 51,
+      "high": 49,
       "low": 36,
-      "precip": 0.39,
-      "windspeed": 21,
-      "code": 71
+      "precip": 0.52,
+      "windspeed": 22,
+      "code": 73
     },
     {
       "date": "2026-12-26",
       "high": 49,
-      "low": 38,
+      "low": 36,
       "precip": 0.0,
-      "windspeed": 16,
+      "windspeed": 18,
       "code": 3
     },
     {
       "date": "2026-12-27",
-      "high": 49,
+      "high": 47,
       "low": 42,
-      "precip": 0.0,
-      "windspeed": 12,
-      "code": 3
+      "precip": 0.01,
+      "windspeed": 8,
+      "code": 51
+    },
+    {
+      "date": "2026-12-28",
+      "high": 44,
+      "low": 36,
+      "precip": 0.09,
+      "windspeed": 15,
+      "code": 51
     }
   ],
   "avg_pace_sec": 568.9,
@@ -2542,5 +2542,5 @@
     "Z5": 0
   },
   "max_hr": 190,
-  "advice": "**Fitness Assessment**\nTom, your aerobic engine is in a great place following your peak training block, highlighted by your 16.51-mile effort in October (\u201cRich Girl\u201d) where you averaged 9:47/mi with an efficient 251W. Your heart rate has shown fantastic downward trends into Z2 (averaging 142-152 bpm), proving your cardiovascular efficiency is strengthening. Based on your Riegel predictions, you are primed for a robust 4:18:57 marathon pace (~9:28/mi) once you transition back into high mileage.\n\n**This Week's Focus**\nSince the NYC Marathon has already passed, we are officially in an off-season base-maintenance phase following Hal Higdon Novice 2 Week 18 guidelines (totaling just 9 miles this week). Keep Tuesday (3m), Wednesday (2m), and Saturday (2m) strictly conversational and easy. Target your Zone 2 heart rate cap of <154 bpm while letting your pace comfortably settle around your natural 9:00\u20139:30/mi stride.\n\n**Key Priorities**\n\u2022 Keep all three short runs strictly in Zone 2, making sure your heart rate stays well below the 154 bpm threshold.\n\u2022 Monitor the gusty local weather\u2014winds hitting 19-32 mph midweek mean you should dress in layers and not stress if pace fluctuates slightly.\n\u2022 Focus on complete rest on Thursday and Friday to let your body fully absorb the recovery mileage.\n\n**Watch Out For**\nWatch out for the blustery, wet weather pattern coming in midweek (drizzle and 21\u201332 mph winds on Wednesday and Thursday), which can artificially spike your heart rate or throw off your stride. \n\n**Upcoming Milestones**\nLook forward to wrapping up this light recovery week successfully and setting your sights on a brand new, structured winter base-building block starting next Monday."
+  "advice": "**Fitness Assessment**\nTom, your aerobic base is looking exceptionally solid, highlighted by a steady Zone 2 average heart rate of 142 bpm during your 1.77-mile run on October 30th and a strong 16.51-mile effort averaging 251W. Your heart rate has trended down by 10 bpm over your last six runs, proving fantastic physiological adaptation heading into the final stretch. Based on your recent output, your Riegel-predicted marathon finish sits right around 4:18:57 with an average pace of 9:28/mi.\n\n**This Week's Focus**\nSince we are in a unique post-race / reset window, keep your Tuesday (3 miles), Wednesday (2 miles), and Saturday (2 miles) runs firmly in the easy Zone 2 bracket. Target an easy conversational pace around your recent 9:30\u201311:00/mi recovery range while strictly keeping your heart rate under your 154 bpm ceiling. Treat these short efforts as pure active recovery to let your legs bounce back from the taper and race cycle.\n\n**Key Priorities**\n* Keep all short runs this week strictly in Zone 2, making sure your heart rate stays well below the 154 bpm threshold.\n* Respect the weather and gear up properly for the upcoming rain and high winds forecast for mid-week.\n* Focus on consistent, short aerobic maintenance (3m, 2m, 2m) without pushing the pace or testing your limits.\n\n**Watch Out For**\nWatch out for the brutal mid-week weather shift\u2014tomorrow brings 19mph winds and rain, escalating to 29mph gusts on Thursday, which makes outdoor recovery runs treacherous if you aren't bundled up or willing to take it to the treadmill. \n\n**Upcoming Milestones**\nLook forward to successfully closing out this final transition week of the block, after which we can fully celebrate your NYC Marathon completion and map out your next big racing cycle."
 }
