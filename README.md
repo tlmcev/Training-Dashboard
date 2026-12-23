@@ -17,10 +17,10 @@
 ## AI Coach Snapshot
 
 **Fitness Assessment**
-Tom, your aerobic base is looking exceptionally solid, highlighted by a steady Zone 2 average heart rate of 142 bpm during your 1.77-mile run on October 30th and a strong 16.51-mile effort averaging 251W. Your heart rate has trended down by 10 bpm over your last six runs, proving fantastic physiological adaptation heading into the final stretch. Based on your recent output, your Riegel-predicted marathon finish sits right around 4:18:57 with an average pace of 9:28/mi.
+Tom, your aerobic base is looking rock solid as you wrap up this cycle, highlighted by a fantastic 16.51-mile long run on October 3rd at a steady 9:47/mi pace with an average heart rate of 152 bpm. Your heart rate has trended down by 10 bpm over your last six runs, showcasing textbook aerobic adaptation. With an average Z2 wattage hovering around 250W–265W and Riegel predictions pointing toward a 4:18 marathon, you are primed for race day.
 
 **This Week's Focus**
-Since we are in a unique post-race / reset window, keep your Tuesday (3 miles), Wednesday (2 miles), and Saturday (2 miles) runs firmly in the easy Zone 2 bracket. Target an easy conversational pace around your recent 9:30–11:00/mi recovery range while strictly keeping your heart rate under your 154 bpm ceiling. Treat these short efforts as pure active recovery to let your legs bounce back from the taper and race cycle.
+Today's 2-mile run and Saturday's 2-mile shakeout should be treated as ultra-easy recovery efforts, keeping your heart rate firmly below the 154 bpm Z2 ceiling. Aim for a conversational 9:30–10:00/mi pace on these short stints to keep your legs fresh without accumulating fatigue. Sunday is race day—your major focus is starting conservatively in Z2, locking into a ~9:28/mi rhythm, and saving your energy for the final 6.2 miles.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Since we are in a unique post-race / reset window, keep your Tuesday (3 miles), 
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-22 17:45:41 UTC | Run ID: 51126956785*
+*Last updated: 2026-12-23 17:39:21 UTC | Run ID: 51396813543*

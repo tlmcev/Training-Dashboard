@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:45:41",
+  "updated_at": "2026-12-23 17:39:21",
   "current_week": 18,
   "phase": "training",
   "days_to_plan_start": 0,
@@ -2439,60 +2439,60 @@
   ],
   "weather": [
     {
-      "date": "2026-12-22",
-      "high": 46,
-      "low": 33,
+      "date": "2026-12-23",
+      "high": 60,
+      "low": 36,
       "precip": 0.0,
-      "windspeed": 6,
+      "windspeed": 17,
       "code": 3
     },
     {
-      "date": "2026-12-23",
-      "high": 59,
-      "low": 32,
-      "precip": 0.06,
-      "windspeed": 19,
-      "code": 61
-    },
-    {
       "date": "2026-12-24",
-      "high": 58,
-      "low": 47,
-      "precip": 2.42,
-      "windspeed": 29,
+      "high": 62,
+      "low": 51,
+      "precip": 1.63,
+      "windspeed": 26,
       "code": 65
     },
     {
       "date": "2026-12-25",
-      "high": 49,
-      "low": 36,
-      "precip": 0.52,
+      "high": 51,
+      "low": 35,
+      "precip": 0.5,
       "windspeed": 22,
-      "code": 73
+      "code": 63
     },
     {
       "date": "2026-12-26",
-      "high": 49,
-      "low": 36,
+      "high": 47,
+      "low": 35,
       "precip": 0.0,
-      "windspeed": 18,
+      "windspeed": 16,
       "code": 3
     },
     {
       "date": "2026-12-27",
-      "high": 47,
-      "low": 42,
-      "precip": 0.01,
-      "windspeed": 8,
-      "code": 51
+      "high": 45,
+      "low": 40,
+      "precip": 0.06,
+      "windspeed": 12,
+      "code": 53
     },
     {
       "date": "2026-12-28",
       "high": 44,
-      "low": 36,
-      "precip": 0.09,
-      "windspeed": 15,
-      "code": 51
+      "low": 35,
+      "precip": 0.72,
+      "windspeed": 30,
+      "code": 63
+    },
+    {
+      "date": "2026-12-29",
+      "high": 41,
+      "low": 33,
+      "precip": 0.0,
+      "windspeed": 17,
+      "code": 3
     }
   ],
   "avg_pace_sec": 568.9,
@@ -2542,5 +2542,5 @@
     "Z5": 0
   },
   "max_hr": 190,
-  "advice": "**Fitness Assessment**\nTom, your aerobic base is looking exceptionally solid, highlighted by a steady Zone 2 average heart rate of 142 bpm during your 1.77-mile run on October 30th and a strong 16.51-mile effort averaging 251W. Your heart rate has trended down by 10 bpm over your last six runs, proving fantastic physiological adaptation heading into the final stretch. Based on your recent output, your Riegel-predicted marathon finish sits right around 4:18:57 with an average pace of 9:28/mi.\n\n**This Week's Focus**\nSince we are in a unique post-race / reset window, keep your Tuesday (3 miles), Wednesday (2 miles), and Saturday (2 miles) runs firmly in the easy Zone 2 bracket. Target an easy conversational pace around your recent 9:30\u201311:00/mi recovery range while strictly keeping your heart rate under your 154 bpm ceiling. Treat these short efforts as pure active recovery to let your legs bounce back from the taper and race cycle.\n\n**Key Priorities**\n* Keep all short runs this week strictly in Zone 2, making sure your heart rate stays well below the 154 bpm threshold.\n* Respect the weather and gear up properly for the upcoming rain and high winds forecast for mid-week.\n* Focus on consistent, short aerobic maintenance (3m, 2m, 2m) without pushing the pace or testing your limits.\n\n**Watch Out For**\nWatch out for the brutal mid-week weather shift\u2014tomorrow brings 19mph winds and rain, escalating to 29mph gusts on Thursday, which makes outdoor recovery runs treacherous if you aren't bundled up or willing to take it to the treadmill. \n\n**Upcoming Milestones**\nLook forward to successfully closing out this final transition week of the block, after which we can fully celebrate your NYC Marathon completion and map out your next big racing cycle."
+  "advice": "**Fitness Assessment**\nTom, your aerobic base is looking rock solid as you wrap up this cycle, highlighted by a fantastic 16.51-mile long run on October 3rd at a steady 9:47/mi pace with an average heart rate of 152 bpm. Your heart rate has trended down by 10 bpm over your last six runs, showcasing textbook aerobic adaptation. With an average Z2 wattage hovering around 250W\u2013265W and Riegel predictions pointing toward a 4:18 marathon, you are primed for race day.\n\n**This Week's Focus**\nToday's 2-mile run and Saturday's 2-mile shakeout should be treated as ultra-easy recovery efforts, keeping your heart rate firmly below the 154 bpm Z2 ceiling. Aim for a conversational 9:30\u201310:00/mi pace on these short stints to keep your legs fresh without accumulating fatigue. Sunday is race day\u2014your major focus is starting conservatively in Z2, locking into a ~9:28/mi rhythm, and saving your energy for the final 6.2 miles.\n\n**Key Priorities**\n* Keep all easy runs strictly in Zone 2, maintaining your heart rate under 154 bpm (aiming for that sweet spot around 140\u2013145 bpm seen in your recent 9:00\u20139:30/mi training miles).\n* Stick meticulously to your pacing strategy on Sunday; do not let the adrenaline of the early miles drag you below a 9:00/mi pace too soon.\n* Prioritize hydration and carb-loading over the next 48 hours to top off your glycogen stores for the 26.2-mile journey.\n\n**Watch Out For**\nWatch out for the temptation to bank time in the first few miles of Sunday's race, especially since your recent pre-race shakeouts like \"New York Groove\" (6.92mi @ 9:23/mi) showed a tendency to drift into higher heart rates (up to 172 bpm max). \n\n**Upcoming Milestones**\nYou get to run the TCS New York City Marathon this Sunday, November 1st, officially crossing the finish line of your 18-week Hal Higdon Novice 2 journey!"
 }
