@@ -17,10 +17,10 @@
 ## AI Coach Snapshot
 
 **Fitness Assessment**
-Tom, your aerobic base is looking rock solid as you wrap up this cycle, highlighted by a fantastic 16.51-mile long run on October 3rd at a steady 9:47/mi pace with an average heart rate of 152 bpm. Your heart rate has trended down by 10 bpm over your last six runs, showcasing textbook aerobic adaptation. With an average Z2 wattage hovering around 250W–265W and Riegel predictions pointing toward a 4:18 marathon, you are primed for race day.
+Tom, your aerobic engine is in a great place following your strong build into the NYC Marathon, averaging a solid 9:28/mi overall pace with predicted milestones like a 2:04 half marathon. Your heart rate data shows fantastic efficiency, spending 74% of your recent runs locked comfortably in Z2 (under 154 bpm) while maintaining steady power output around 250–275W. That aerobic adaptation paired with a downward HR trend over your final weeks proves your endurance base is fully locked in.
 
 **This Week's Focus**
-Today's 2-mile run and Saturday's 2-mile shakeout should be treated as ultra-easy recovery efforts, keeping your heart rate firmly below the 154 bpm Z2 ceiling. Aim for a conversational 9:30–10:00/mi pace on these short stints to keep your legs fresh without accumulating fatigue. Sunday is race day—your major focus is starting conservatively in Z2, locking into a ~9:28/mi rhythm, and saving your energy for the final 6.2 miles.
+Following the Hal Higdon Novice 2 taper and post-race recovery structure, today is a scheduled rest day paired with heavy rain and 26 mph winds, so stay completely off your feet. For your upcoming short runs (3 miles on Tuesday, 2 miles on Wednesday and Saturday), strictly cap your effort in Z2 below 154 bpm at an easy conversational pace around 9:30–10:30/mi. Let your body fully absorb the past months of training without pushing the pace.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Today's 2-mile run and Saturday's 2-mile shakeout should be treated as ultra-eas
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-23 17:39:21 UTC | Run ID: 51396813543*
+*Last updated: 2026-12-24 17:28:35 UTC | Run ID: 51634555021*
