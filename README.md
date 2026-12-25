@@ -17,10 +17,10 @@
 ## AI Coach Snapshot
 
 **Fitness Assessment**
-Tom, your aerobic engine is in a great place following your strong build into the NYC Marathon, averaging a solid 9:28/mi overall pace with predicted milestones like a 2:04 half marathon. Your heart rate data shows fantastic efficiency, spending 74% of your recent runs locked comfortably in Z2 (under 154 bpm) while maintaining steady power output around 250–275W. That aerobic adaptation paired with a downward HR trend over your final weeks proves your endurance base is fully locked in.
+Tom, your aerobic base is looking exceptionally solid, highlighted by your 16.51-mile effort at a 9:47/mi pace while maintaining an average heart rate of 152 bpm in Zone 2. Your recent trend shows heart rates dropping by roughly 10 bpm across your last six runs, proving strong aerobic adaptation and cardiac efficiency under a 190 bpm max HR ceiling. Factoring in your recent 6.92-mile run at a 9:23/mi pace and an average wattage output hovering near 250W–277W, your Riegel-predicted 4:18:57 marathon finish is well within your grasp.
 
 **This Week's Focus**
-Following the Hal Higdon Novice 2 taper and post-race recovery structure, today is a scheduled rest day paired with heavy rain and 26 mph winds, so stay completely off your feet. For your upcoming short runs (3 miles on Tuesday, 2 miles on Wednesday and Saturday), strictly cap your effort in Z2 below 154 bpm at an easy conversational pace around 9:30–10:30/mi. Let your body fully absorb the past months of training without pushing the pace.
+Since today is Friday, December 25, and your Hal Higdon Novice 2 taper week for the November 1st race has long passed, we are treating this as an off-season base-maintenance week. The plan calls for light 2-mile runs on Saturday and Sunday, which you should execute strictly in Zone 2 below 154 bpm at an easy conversational pace around 9:30–10:00/mi. Keep your mid-week Tuesday (3m) and Wednesday (2m) efforts equally relaxed, avoiding any accidental creep into Zone 3 (155–169 bpm).
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Following the Hal Higdon Novice 2 taper and post-race recovery structure, today 
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-24 17:28:35 UTC | Run ID: 51634555021*
+*Last updated: 2026-12-25 17:25:45 UTC | Run ID: 51821623999*
