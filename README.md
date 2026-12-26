@@ -17,10 +17,10 @@
 ## AI Coach Snapshot
 
 **Fitness Assessment**
-Tom, your aerobic base is looking exceptionally solid, highlighted by your 16.51-mile effort at a 9:47/mi pace while maintaining an average heart rate of 152 bpm in Zone 2. Your recent trend shows heart rates dropping by roughly 10 bpm across your last six runs, proving strong aerobic adaptation and cardiac efficiency under a 190 bpm max HR ceiling. Factoring in your recent 6.92-mile run at a 9:23/mi pace and an average wattage output hovering near 250W–277W, your Riegel-predicted 4:18:57 marathon finish is well within your grasp.
+Tom, your aerobic base is looking remarkably solid, as evidenced by your Z2 heart rate trending down by 10 bpm over your final weeks of training before peaking at the NYC Marathon. During your 16.51-mile run for “Rich Girl” on October 3, you maintained a steady 9:47/mi pace at an average of 152 bpm, and you replicated that strong efficiency during your 13.57-mile effort for “Let’s Go Crazy” at a 9:39/mi pace. Your power output has consistently hovered between 230W and 277W, proving you've built a sustainable engine capable of supporting your Riegel-predicted 4:18:57 marathon finish.
 
 **This Week's Focus**
-Since today is Friday, December 25, and your Hal Higdon Novice 2 taper week for the November 1st race has long passed, we are treating this as an off-season base-maintenance week. The plan calls for light 2-mile runs on Saturday and Sunday, which you should execute strictly in Zone 2 below 154 bpm at an easy conversational pace around 9:30–10:00/mi. Keep your mid-week Tuesday (3m) and Wednesday (2m) efforts equally relaxed, avoiding any accidental creep into Zone 3 (155–169 bpm).
+Since today is Saturday, December 26, and your marathon already occurred back on November 1, we are in a completely different training cycle, but if we look at your template, your short 2-mile shakeout run today should be an easy Z2 effort kept well below 154 bpm. Tomorrow's scheduled long run on the Novice 2 plan is your historical marathon date, so treat any miles you log this weekend as a celebratory victory lap rather than a grueling test. Keep your mid-week short runs (3 miles on Tuesday, 2 miles on Wednesday) conversational and strictly easy to allow your body to fully absorb your off-season mileage.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Since today is Friday, December 25, and your Hal Higdon Novice 2 taper week for 
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-25 17:25:45 UTC | Run ID: 51821623999*
+*Last updated: 2026-12-26 16:41:58 UTC | Run ID: 51976996132*
