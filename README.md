@@ -16,11 +16,11 @@
 
 ## AI Coach Snapshot
 
-**Fitness Assessment**
-Tom, your aerobic base is looking exceptionally strong, highlighted by your heart rate trending down by 10 bpm over your last six runs despite consistent pacing. Your peak long runs, such as the 16.51-mile effort averaging a 9:47/mi pace at 251W, indicate your body is efficiently handling high-volume stress in Zone 2. Furthermore, Riegel's formula positions you well with a predicted marathon finish time of 4:18:57 based on your solid training paces averaging around 9:28/mi.
+**Fitness Assessment**  
+Tom, your aerobic engine is in a great place with 74% of your recent miles locked into Zone 2 and your average heart rate trending down by 10 bpm over your last six runs. Your long efforts, like the 16.51-mile run averaging 152 bpm, show phenomenal stamina that aligns with your predicted 4:18:57 marathon finish. Holding a steady 9:23/mi pace during "New York Groove" at 144 bpm proves your efficiency at race distance is right on target.
 
-**This Week's Focus**
-Since today marks your scheduled NYC Marathon from the tail end of your cycle, use this week for structured active recovery and rebuilding your baseline. For your Tuesday (3m), Wednesday (2m), and Saturday (2m) runs, strictly cap your efforts in Zone 2 below 154 bpm, aiming for an easy conversational pace around 9:30 to 10:30/mi. Respect the rest days on Monday, Thursday, and Friday to let your legs fully absorb the taper and post-race recalibration.
+**This Week's Focus**  
+With the NYC Marathon already behind us in this timeline, we are in a true recovery and base-rebuilding rhythm with very low mileage (3 miles Tuesday, 2 miles Wednesday, and 2 miles Saturday). Keep Tuesday and Saturday's short outings strictly conversational, targeting your Z2 ceiling below 154 bpm at an easy 9:30–10:30/mi pace. Wednesday's 2-mile run should feel like a pure shakeout, keeping your heart rate well anchored in the low 130s or Z1/Z2 threshold.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Since today marks your scheduled NYC Marathon from the tail end of your cycle, u
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-27 17:09:42 UTC | Run ID: 52142779231*
+*Last updated: 2026-12-28 21:14:28 UTC | Run ID: 52386942361*
