@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 18:23:14",
+  "updated_at": "2026-12-30 18:09:53",
   "current_week": 18,
   "phase": "training",
   "days_to_plan_start": 0,
@@ -2439,25 +2439,17 @@
   ],
   "weather": [
     {
-      "date": "2026-12-29",
-      "high": 43,
-      "low": 36,
-      "precip": 0.02,
-      "windspeed": 15,
-      "code": 51
-    },
-    {
       "date": "2026-12-30",
-      "high": 40,
+      "high": 42,
       "low": 32,
-      "precip": 0.04,
+      "precip": 0.16,
       "windspeed": 13,
-      "code": 73
+      "code": 75
     },
     {
       "date": "2026-12-31",
-      "high": 46,
-      "low": 32,
+      "high": 42,
+      "low": 31,
       "precip": 0.0,
       "windspeed": 8,
       "code": 3
@@ -2465,33 +2457,41 @@
     {
       "date": "2027-01-01",
       "high": 45,
-      "low": 36,
+      "low": 32,
       "precip": 0.0,
       "windspeed": 6,
       "code": 3
     },
     {
       "date": "2027-01-02",
-      "high": 42,
-      "low": 35,
-      "precip": 0.16,
-      "windspeed": 13,
-      "code": 71
+      "high": 40,
+      "low": 34,
+      "precip": 0.25,
+      "windspeed": 18,
+      "code": 85
     },
     {
       "date": "2027-01-03",
-      "high": 40,
-      "low": 32,
+      "high": 42,
+      "low": 31,
       "precip": 0.0,
-      "windspeed": 15,
-      "code": 45
+      "windspeed": 16,
+      "code": 0
     },
     {
       "date": "2027-01-04",
-      "high": 40,
-      "low": 32,
+      "high": 35,
+      "low": 30,
       "precip": 0.0,
-      "windspeed": 14,
+      "windspeed": 16,
+      "code": 0
+    },
+    {
+      "date": "2027-01-05",
+      "high": 38,
+      "low": 30,
+      "precip": 0.0,
+      "windspeed": 10,
       "code": 0
     }
   ],
@@ -2542,5 +2542,5 @@
     "Z5": 0
   },
   "max_hr": 190,
-  "advice": "**Fitness Assessment**  \nTom, your aerobic base is in a strong place with 74% of your recent miles locked comfortably in Zone 2. Your heart rate has trended down by 10 bpm over your last six runs\u2014such as cruising your 6.92-mile \"New York Groove\" run at a 9:23/mi pace while keeping your average HR at 144 bpm. Based on your Riegel predictions, your sustained consistency has you tracking toward an impressive 4:18:57 marathon finish.\n\n**This Week's Focus**  \nThe Hal Higdon taper and race week are now safely in the rearview mirror, so we are shifting back into an easy base-building rhythm. Today's 3-mile run, Wednesday's 2-miler, and Saturday's 2-miler should all strictly target your Zone 2 aerobic threshold, keeping your heart rate well under 154 bpm. Expect a chilly, damp environment out there, with a drizzly 43\u00b0F today and cold rain at 40\u00b0F on Wednesday, so dress in warm layers to keep those easy paces comfortable.\n\n**Key Priorities**  \n\u2022 Keep your heart rate strictly below the 154 bpm ceiling on all Z2 base runs, mirroring the steady control you showed during your 1.81-mi shakeout at a 128 bpm average.  \n\u2022 Focus on smooth, conversational cadences around a 9:30/mi to 10:15/mi effort level to let your legs fully adapt without accumulating fatigue in the cold drizzle.  \n\n**Watch Out For**  \nWatch out for slick, wet pavement during today's drizzle (43\u00b0F) and Wednesday's cold rain (40\u00b0F), which combined with the 13\u201315 mph winds could make traction tricky and elevate your heart rate if you slip or tense up. \n\n**Upcoming Milestones**  \nLook forward to putting this foundational winter mileage behind you as we gradually build your weekly volume back up toward spring base-building goals."
+  "advice": "**Fitness Assessment**\nTom, your aerobic engine is in a great place, anchored by your consistent Z2 work where your heart rate averaged a controlled 142 to 152 bpm across your longer efforts. Your data shows fantastic endurance capacity, highlighted by your 16.51-mile run (\"Rich Girl\") at a 9:47/mi pace and a strong 13.57-mile effort (\"Let's Go Crazy\") at 9:39/mi. With a predicted Riegel marathon finish time of 4:18:57 (averaging 9:28/mi), your baseline strength is fully established.\n\n**This Week's Focus**\nToday's 2-mile run should be an easy Z2 effort, keeping your heart rate strictly below the 154 bpm threshold at an easy conversational pace around 9:30\u201310:00/mi. Saturday calls for another short 2-mile shakeout to keep the legs ticking over without accumulating fatigue. Treat these mid-week and weekend miles as pure recovery, ignoring speed in favor of smooth, relaxed mechanics.\n\n**Key Priorities**\n* Keep all short runs firmly in Zone 2, making sure your heart rate stays under 154 bpm (utilizing your max HR of 190 bpm).\n* Monitor your perceived exertion carefully during today's run, factoring in the cold rain and 43\u00b0F weather in NYC.\n\n**Watch Out For**\nWatch out for the chilly, wet weather today (42\u00b0F with 13mph winds and cold rain), which can cause your muscles to tighten up quickly; make sure you get a dynamic warm-up indoors before stepping outside.\n\n**Upcoming Milestones**\nLook forward to successfully closing out this final taper week and letting your body fully absorb months of hard training ahead of the New Year."
 }

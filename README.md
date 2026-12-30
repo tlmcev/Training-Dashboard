@@ -16,11 +16,11 @@
 
 ## AI Coach Snapshot
 
-**Fitness Assessment**  
-Tom, your aerobic base is in a strong place with 74% of your recent miles locked comfortably in Zone 2. Your heart rate has trended down by 10 bpm over your last six runs—such as cruising your 6.92-mile "New York Groove" run at a 9:23/mi pace while keeping your average HR at 144 bpm. Based on your Riegel predictions, your sustained consistency has you tracking toward an impressive 4:18:57 marathon finish.
+**Fitness Assessment**
+Tom, your aerobic engine is in a great place, anchored by your consistent Z2 work where your heart rate averaged a controlled 142 to 152 bpm across your longer efforts. Your data shows fantastic endurance capacity, highlighted by your 16.51-mile run ("Rich Girl") at a 9:47/mi pace and a strong 13.57-mile effort ("Let's Go Crazy") at 9:39/mi. With a predicted Riegel marathon finish time of 4:18:57 (averaging 9:28/mi), your baseline strength is fully established.
 
-**This Week's Focus**  
-The Hal Higdon taper and race week are now safely in the rearview mirror, so we are shifting back into an easy base-building rhythm. Today's 3-mile run, Wednesday's 2-miler, and Saturday's 2-miler should all strictly target your Zone 2 aerobic threshold, keeping your heart rate well under 154 bpm. Expect a chilly, damp environment out there, with a drizzly 43°F today and cold rain at 40°F on Wednesday, so dress in warm layers to keep those easy paces comfortable.
+**This Week's Focus**
+Today's 2-mile run should be an easy Z2 effort, keeping your heart rate strictly below the 154 bpm threshold at an easy conversational pace around 9:30–10:00/mi. Saturday calls for another short 2-mile shakeout to keep the legs ticking over without accumulating fatigue. Treat these mid-week and weekend miles as pure recovery, ignoring speed in favor of smooth, relaxed mechanics.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ The Hal Higdon taper and race week are now safely in the rearview mirror, so we 
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-29 18:23:14 UTC | Run ID: 52584921951*
+*Last updated: 2026-12-30 18:09:53 UTC | Run ID: 52809883595*
