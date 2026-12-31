@@ -16,11 +16,11 @@
 
 ## AI Coach Snapshot
 
-**Fitness Assessment**
-Tom, your aerobic engine is in a great place, anchored by your consistent Z2 work where your heart rate averaged a controlled 142 to 152 bpm across your longer efforts. Your data shows fantastic endurance capacity, highlighted by your 16.51-mile run ("Rich Girl") at a 9:47/mi pace and a strong 13.57-mile effort ("Let's Go Crazy") at 9:39/mi. With a predicted Riegel marathon finish time of 4:18:57 (averaging 9:28/mi), your baseline strength is fully established.
+**Fitness Assessment**  
+Tom, your aerobic engine is in a great place, anchored by a solid marathon block peaking with your 16.51-mile effort in October at a steady 9:47/mi pace while averaging 152 bpm (Z2). Your heart rate has trended down by 10 bpm over your recent runs, proving strong physiological adaptation and efficiency at a projected 4:18:57 marathon fitness level. Your power output consistently sits around 250–270W on your easy-to-moderate efforts, reflecting reliable and repeatable biomechanics.
 
-**This Week's Focus**
-Today's 2-mile run should be an easy Z2 effort, keeping your heart rate strictly below the 154 bpm threshold at an easy conversational pace around 9:30–10:00/mi. Saturday calls for another short 2-mile shakeout to keep the legs ticking over without accumulating fatigue. Treat these mid-week and weekend miles as pure recovery, ignoring speed in favor of smooth, relaxed mechanics.
+**This Week's Focus**  
+With today being Thursday, December 31, 2026—two months post-marathon—we are treating this as an active recovery and base-rebuilding phase rather than following the stale historical taper week. Your short Tuesday (3mi) and Wednesday (2mi) runs should be kept strictly conversational in Zone 2, staying well below your 154 bpm ceiling at an easy 9:30–10:30/mi pace. Enjoy your rest days today and Friday, keeping Saturday's 2-mile shakeout purely for flushing the legs in the low 40-degree winter weather.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ Today's 2-mile run should be an easy Z2 effort, keeping your heart rate strictly
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-30 18:09:53 UTC | Run ID: 52809883595*
+*Last updated: 2026-12-31 18:18:02 UTC | Run ID: 53015581601*
