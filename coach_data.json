@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 18:18:02",
+  "updated_at": "2027-01-01 18:38:13",
   "current_week": 18,
   "phase": "training",
   "days_to_plan_start": 0,
@@ -2439,40 +2439,32 @@
   ],
   "weather": [
     {
-      "date": "2026-12-31",
-      "high": 44,
-      "low": 30,
-      "precip": 0.0,
-      "windspeed": 8,
-      "code": 3
-    },
-    {
       "date": "2027-01-01",
       "high": 42,
-      "low": 31,
+      "low": 30,
       "precip": 0.0,
       "windspeed": 4,
       "code": 3
     },
     {
       "date": "2027-01-02",
-      "high": 43,
-      "low": 34,
+      "high": 39,
+      "low": 29,
       "precip": 0.0,
-      "windspeed": 13,
+      "windspeed": 14,
       "code": 3
     },
     {
       "date": "2027-01-03",
-      "high": 42,
-      "low": 32,
+      "high": 41,
+      "low": 28,
       "precip": 0.0,
-      "windspeed": 15,
-      "code": 0
+      "windspeed": 14,
+      "code": 1
     },
     {
       "date": "2027-01-04",
-      "high": 43,
+      "high": 44,
       "low": 32,
       "precip": 0.0,
       "windspeed": 10,
@@ -2480,19 +2472,27 @@
     },
     {
       "date": "2027-01-05",
-      "high": 45,
-      "low": 35,
+      "high": 44,
+      "low": 36,
       "precip": 0.0,
-      "windspeed": 7,
-      "code": 3
+      "windspeed": 5,
+      "code": 1
     },
     {
       "date": "2027-01-06",
-      "high": 47,
+      "high": 46,
       "low": 38,
-      "precip": 0.0,
-      "windspeed": 8,
-      "code": 3
+      "precip": 0.02,
+      "windspeed": 5,
+      "code": 51
+    },
+    {
+      "date": "2027-01-07",
+      "high": 45,
+      "low": 42,
+      "precip": 0.07,
+      "windspeed": 11,
+      "code": 51
     }
   ],
   "avg_pace_sec": 568.9,
@@ -2542,5 +2542,5 @@
     "Z5": 0
   },
   "max_hr": 190,
-  "advice": "**Fitness Assessment**  \nTom, your aerobic engine is in a great place, anchored by a solid marathon block peaking with your 16.51-mile effort in October at a steady 9:47/mi pace while averaging 152 bpm (Z2). Your heart rate has trended down by 10 bpm over your recent runs, proving strong physiological adaptation and efficiency at a projected 4:18:57 marathon fitness level. Your power output consistently sits around 250\u2013270W on your easy-to-moderate efforts, reflecting reliable and repeatable biomechanics.\n\n**This Week's Focus**  \nWith today being Thursday, December 31, 2026\u2014two months post-marathon\u2014we are treating this as an active recovery and base-rebuilding phase rather than following the stale historical taper week. Your short Tuesday (3mi) and Wednesday (2mi) runs should be kept strictly conversational in Zone 2, staying well below your 154 bpm ceiling at an easy 9:30\u201310:30/mi pace. Enjoy your rest days today and Friday, keeping Saturday's 2-mile shakeout purely for flushing the legs in the low 40-degree winter weather.\n\n**Key Priorities**  \n\u2022 Keep all recovery and base miles strictly in Zone 2, capping your heart rate at 154 bpm (aiming for an average closer to your recent shakeout paces of 11:00+/mi in the chilly 40\u00b0F air).  \n\u2022 Honor the scheduled rest days today (Thursday) and Friday to let your joints adapt to rebuilding mileage in the colder winter conditions.  \n\n**Watch Out For**  \nBe mindful of the temperature drop\u2014with highs in the low 40s and winds up to 15 mph this weekend, running too fast too soon in cold air can artificially spike your heart rate and cause unnecessary respiratory strain. \n\n**Upcoming Milestones**  \nLook forward to gradually building your weekly aerobic base through January, laying the groundwork to target a spring 5K or half marathon PR based on your stellar Riegel projections."
+  "advice": "**Fitness Assessment**\nTom, your aerobic engine is in a great place, anchored by a steady Z2 heart rate averaging around 144\u2013152 bpm across your longer efforts like your 16.5-mile run at 9:47/mi. Your recent drop of 10 bpm across your last six runs highlights fantastic aerobic adaptation and efficiency as you build base strength. Powered by an average output of 250-260W on your distance days, Riegel's formula positions you well with a predicted marathon capability of 4:18:57 at a ~9:28/mi pace. \n\n**This Week's Focus**\nSince we are technically looking back at your race block and managing a quirky chronological bridge to today, treat this week's light, tapering-style mileage as active recovery and base maintenance. Keep your scheduled short runs (2\u20133 miles) strictly conversational and easy, anchoring your heart rate in Z2 below 154 bpm at an effortless 9:30\u201310:30/mi pace. Use the crisp 40-degree January weather to enjoy the miles without chasing any specific speed targets.\n\n**Key Priorities**\n* **Cap the Heart Rate:** Keep all easy and short recovery runs strictly inside Z2, ensuring your HR stays safely under the 154 bpm ceiling.\n* **Embrace the Cold Weather Prep:** With temps hovering in the low 40s and light winds (4\u201314 mph) this week, dial in your winter layering so you can maintain relaxed Z2 form without overheating or catching a chill.\n* **Honor the Rest Days:** Respect the scheduled rest and light mileage days to let your musculoskeletal system fully absorb your previous heavy training blocks.\n\n**Watch Out For**\nWatch out for creeping pace during your easy 2-to-3-mile efforts; it's easy to accidentally drift into Z3 (155\u2013169 bpm) when legs feel fresh on short routes, as seen in past runs like your 8.69-mile effort where HR clipped 176 bpm. \n\n**Upcoming Milestones**\nLook forward to building out a fresh, structured off-season base-building block this January to turn your 4:18 predicted marathon fitness into an even faster reality for your next start line."
 }

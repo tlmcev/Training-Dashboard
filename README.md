@@ -16,11 +16,11 @@
 
 ## AI Coach Snapshot
 
-**Fitness Assessment**  
-Tom, your aerobic engine is in a great place, anchored by a solid marathon block peaking with your 16.51-mile effort in October at a steady 9:47/mi pace while averaging 152 bpm (Z2). Your heart rate has trended down by 10 bpm over your recent runs, proving strong physiological adaptation and efficiency at a projected 4:18:57 marathon fitness level. Your power output consistently sits around 250–270W on your easy-to-moderate efforts, reflecting reliable and repeatable biomechanics.
+**Fitness Assessment**
+Tom, your aerobic engine is in a great place, anchored by a steady Z2 heart rate averaging around 144–152 bpm across your longer efforts like your 16.5-mile run at 9:47/mi. Your recent drop of 10 bpm across your last six runs highlights fantastic aerobic adaptation and efficiency as you build base strength. Powered by an average output of 250-260W on your distance days, Riegel's formula positions you well with a predicted marathon capability of 4:18:57 at a ~9:28/mi pace. 
 
-**This Week's Focus**  
-With today being Thursday, December 31, 2026—two months post-marathon—we are treating this as an active recovery and base-rebuilding phase rather than following the stale historical taper week. Your short Tuesday (3mi) and Wednesday (2mi) runs should be kept strictly conversational in Zone 2, staying well below your 154 bpm ceiling at an easy 9:30–10:30/mi pace. Enjoy your rest days today and Friday, keeping Saturday's 2-mile shakeout purely for flushing the legs in the low 40-degree winter weather.
+**This Week's Focus**
+Since we are technically looking back at your race block and managing a quirky chronological bridge to today, treat this week's light, tapering-style mileage as active recovery and base maintenance. Keep your scheduled short runs (2–3 miles) strictly conversational and easy, anchoring your heart rate in Z2 below 154 bpm at an effortless 9:30–10:30/mi pace. Use the crisp 40-degree January weather to enjoy the miles without chasing any specific speed targets.
 
 
 *[Read full coaching advice →](./latest_advice.txt)*
@@ -51,4 +51,4 @@ With today being Thursday, December 31, 2026—two months post-marathon—we are
 | 18 | Rest | 3m run | 2m run | Rest | Rest | 2m run | **NYC Marathon** |
 
 ---
-*Last updated: 2026-12-31 18:18:02 UTC | Run ID: 53015581601*
+*Last updated: 2027-01-01 18:38:13 UTC | Run ID: 53181847008*
